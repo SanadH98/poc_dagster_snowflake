@@ -55,7 +55,7 @@ POC_DAGSTER/
 │   └─ schedules.py
 │
 ├─ README.md
-└─ setup.cfg / pyproject.toml
+└─ 
 ```
 
 ---
@@ -65,13 +65,11 @@ POC_DAGSTER/
 ### 3.1 Clone Project
 ```bash
 git clone <repo_url>
-cd POC_DAGSTER
+cd poc_dagster_snowflake
 ```
 
 ### 3.2 Install Dependencies
-```bash
-pip install -r requirements.txt
-# Or manually:
+```
 pip install dagster dagit dagster-snowflake dagster-dbt dbt-core dbt-snowflake
 ```
 
@@ -131,7 +129,7 @@ poc_dbt:
 
 ### 4.1 Launch Dagster UI
 ```bash
-dagit -f poc_dagster/definitions.py -p 3000
+ dagster dev  -p 3000
 ```
 - Open browser: `http://localhost:3000`  
 - Jobs appear under **Jobs** tab.
