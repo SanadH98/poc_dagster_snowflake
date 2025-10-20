@@ -1,0 +1,1 @@
+{"_invocation_id": "e4f9fde0-815e-4ceb-b746-ea5781fc2396", "linked": {"0": {"name": "model.poc_dagster.total_amount_with_tax", "type": "model"}, "1": {"name": "model.poc_dagster.recipe_ingredient_status", "type": "model"}}}

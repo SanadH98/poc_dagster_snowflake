@@ -1,0 +1,1371 @@
+[0m00:58:19.277852 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000156D1766660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000156CF709BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000156D2ADFC50>]}
+
+
+============================== 00:58:19.283385 | 6ddc98a0-c914-47af-bd64-c0791fb21e0b ==============================
+[0m00:58:19.283385 [info ] [MainThread]: Running with dbt=1.10.13
+[0m00:58:19.284126 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt run --project-dir C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project --profiles-dir C:\\Users\\Sanad Hamad\\.dbt --select total_amount_with_tax', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'printer_width': '80', 'empty': 'False', 'quiet': 'False', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m00:58:19.955812 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6ddc98a0-c914-47af-bd64-c0791fb21e0b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000156D1E60640>]}
+[0m00:58:20.012251 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6ddc98a0-c914-47af-bd64-c0791fb21e0b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000156D159F460>]}
+[0m00:58:20.013257 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m00:58:20.464022 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m00:58:20.464755 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m00:58:20.465214 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '6ddc98a0-c914-47af-bd64-c0791fb21e0b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000156FBBA5D50>]}
+[0m00:58:25.796207 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.poc_dagster.total_amount_with_tax' (models\total_amount_with_tax.sql) depends on a node named 'raw_data2' which was not found
+[0m00:58:25.799722 [debug] [MainThread]: Command `dbt run` failed at 00:58:25.799118 after 6.77 seconds
+[0m00:58:25.800598 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000156FD0608C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000156FD0626C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000156D299FE70>]}
+[0m00:58:25.801411 [debug] [MainThread]: Flushing usage events
+[0m00:58:27.323667 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:03:31.078230 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3BB6E6660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3B9689BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3BCA5FC50>]}
+
+
+============================== 01:03:31.085782 | abbd0cfc-0b60-4347-ad25-af3cb536d164 ==============================
+[0m01:03:31.085782 [info ] [MainThread]: Running with dbt=1.10.13
+[0m01:03:31.086936 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt run --project-dir C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project --profiles-dir C:\\Users\\Sanad Hamad\\.dbt --select total_amount_with_tax', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'quiet': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m01:03:31.707157 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'abbd0cfc-0b60-4347-ad25-af3cb536d164', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3BBDE0640>]}
+[0m01:03:31.763106 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'abbd0cfc-0b60-4347-ad25-af3cb536d164', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3BB51F460>]}
+[0m01:03:31.764200 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m01:03:31.922577 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m01:03:31.923147 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m01:03:31.923441 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'abbd0cfc-0b60-4347-ad25-af3cb536d164', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E5B25D50>]}
+[0m01:03:32.583178 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'abbd0cfc-0b60-4347-ad25-af3cb536d164', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E6F73890>]}
+[0m01:03:32.618453 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m01:03:32.620130 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m01:03:32.692211 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'abbd0cfc-0b60-4347-ad25-af3cb536d164', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E72C0C90>]}
+[0m01:03:32.694440 [info ] [MainThread]: Found 1 model, 492 macros
+[0m01:03:32.695601 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'abbd0cfc-0b60-4347-ad25-af3cb536d164', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E703FC70>]}
+[0m01:03:32.702412 [info ] [MainThread]: 
+[0m01:03:32.703954 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m01:03:32.705189 [info ] [MainThread]: 
+[0m01:03:32.706693 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m01:03:32.708993 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2'
+[0m01:03:36.031720 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2"
+[0m01:03:36.032180 [debug] [ThreadPool]: On list_POC_DB2: show terse schemas in database POC_DB2
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2"} */
+[0m01:03:36.034370 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:03:39.738677 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 3.705 seconds
+[0m01:03:39.742768 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2_POC_SCHEMA2'
+[0m01:03:39.773723 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2_POC_SCHEMA2"
+[0m01:03:39.774725 [debug] [ThreadPool]: On list_POC_DB2_POC_SCHEMA2: show objects in POC_DB2.POC_SCHEMA2
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2_POC_SCHEMA2"} */;
+[0m01:03:39.775423 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:03:42.592266 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 2.817 seconds
+[0m01:03:42.595348 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'abbd0cfc-0b60-4347-ad25-af3cb536d164', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E76C9190>]}
+[0m01:03:42.670269 [debug] [Thread-1 (]: Began running node model.poc_dagster.total_amount_with_tax
+[0m01:03:42.671630 [info ] [Thread-1 (]: 1 of 1 START sql table model POC_SCHEMA2.total_amount_with_tax ................. [RUN]
+[0m01:03:42.673331 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.poc_dagster.total_amount_with_tax'
+[0m01:03:42.674394 [debug] [Thread-1 (]: Began compiling node model.poc_dagster.total_amount_with_tax
+[0m01:03:42.688308 [debug] [Thread-1 (]: Writing injected SQL for node "model.poc_dagster.total_amount_with_tax"
+[0m01:03:42.691678 [debug] [Thread-1 (]: Began executing node model.poc_dagster.total_amount_with_tax
+[0m01:03:42.788183 [debug] [Thread-1 (]: Writing runtime sql for node "model.poc_dagster.total_amount_with_tax"
+[0m01:03:42.793447 [debug] [Thread-1 (]: Using snowflake connection "model.poc_dagster.total_amount_with_tax"
+[0m01:03:42.794889 [debug] [Thread-1 (]: On model.poc_dagster.total_amount_with_tax: create or replace transient table POC_DB2.POC_SCHEMA2.total_amount_with_tax
+    
+    
+    
+    as (-- models/total_amount_with_tax.sql
+SELECT
+    id,
+    name,
+    amount,
+    amount * 1.1 AS amount_with_tax
+FROM POC_SCHEMA2.RAW_DATA2
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "node_id": "model.poc_dagster.total_amount_with_tax"} */;
+[0m01:03:42.795918 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m01:03:45.523851 [debug] [Thread-1 (]: Snowflake adapter: Snowflake query id: 01bf6d6b-0000-9f09-0000-0000d4795529
+[0m01:03:45.524663 [debug] [Thread-1 (]: Snowflake adapter: Snowflake error: 001003 (42000): SQL compilation error:
+syntax error line 12 at position 149 unexpected ';'.
+[0m01:03:45.530384 [debug] [Thread-1 (]: Database Error in model total_amount_with_tax (models\total_amount_with_tax.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 12 at position 149 unexpected ';'.
+  compiled code at target\run\poc_dagster\models\total_amount_with_tax.sql
+[0m01:03:45.532110 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'abbd0cfc-0b60-4347-ad25-af3cb536d164', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E80C9910>]}
+[0m01:03:45.532549 [error] [Thread-1 (]: 1 of 1 ERROR creating sql table model POC_SCHEMA2.total_amount_with_tax ........ [[31mERROR[0m in 2.86s]
+[0m01:03:45.533502 [debug] [Thread-1 (]: Finished running node model.poc_dagster.total_amount_with_tax
+[0m01:03:45.535006 [debug] [Thread-4 (]: Marking all children of 'model.poc_dagster.total_amount_with_tax' to be skipped because of status 'error'.  Reason: Database Error in model total_amount_with_tax (models\total_amount_with_tax.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 12 at position 149 unexpected ';'.
+  compiled code at target\run\poc_dagster\models\total_amount_with_tax.sql.
+[0m01:03:45.538686 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m01:03:45.539431 [debug] [MainThread]: Connection 'list_POC_DB2' was left open.
+[0m01:03:45.540103 [debug] [MainThread]: On list_POC_DB2: Close
+[0m01:03:45.768373 [debug] [MainThread]: Connection 'list_POC_DB2_POC_SCHEMA2' was left open.
+[0m01:03:45.768871 [debug] [MainThread]: On list_POC_DB2_POC_SCHEMA2: Close
+[0m01:03:45.987491 [debug] [MainThread]: Connection 'model.poc_dagster.total_amount_with_tax' was left open.
+[0m01:03:45.988236 [debug] [MainThread]: On model.poc_dagster.total_amount_with_tax: Close
+[0m01:03:46.206546 [info ] [MainThread]: 
+[0m01:03:46.208010 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 13.50 seconds (13.50s).
+[0m01:03:46.209249 [debug] [MainThread]: Command end result
+[0m01:03:46.222749 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m01:03:46.224247 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m01:03:46.228167 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m01:03:46.228405 [info ] [MainThread]: 
+[0m01:03:46.229659 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m01:03:46.230253 [info ] [MainThread]: 
+[0m01:03:46.230896 [error] [MainThread]: [31mFailure in model total_amount_with_tax (models\total_amount_with_tax.sql)[0m
+[0m01:03:46.231385 [error] [MainThread]:   Database Error in model total_amount_with_tax (models\total_amount_with_tax.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 12 at position 149 unexpected ';'.
+  compiled code at target\run\poc_dagster\models\total_amount_with_tax.sql
+[0m01:03:46.231819 [info ] [MainThread]: 
+[0m01:03:46.232427 [info ] [MainThread]:   compiled code at target\compiled\poc_dagster\models\total_amount_with_tax.sql
+[0m01:03:46.232835 [info ] [MainThread]: 
+[0m01:03:46.235107 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m01:03:46.236014 [debug] [MainThread]: Command `dbt run` failed at 01:03:46.235911 after 15.38 seconds
+[0m01:03:46.236291 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E72A5950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E7072DE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E5C92BD0>]}
+[0m01:03:46.236548 [debug] [MainThread]: Flushing usage events
+[0m01:03:47.630038 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:04:56.051434 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA1D2D6660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA1B235BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA1E64FC50>]}
+
+
+============================== 01:04:56.057978 | c5fe3e55-5e49-4f2c-b4a9-15dce2dc9fed ==============================
+[0m01:04:56.057978 [info ] [MainThread]: Running with dbt=1.10.13
+[0m01:04:56.058769 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt run --project-dir C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project --profiles-dir C:\\Users\\Sanad Hamad\\.dbt --select total_amount_with_tax', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'False', 'log_cache_events': 'False', 'quiet': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m01:04:56.691421 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c5fe3e55-5e49-4f2c-b4a9-15dce2dc9fed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA1D9D0640>]}
+[0m01:04:56.752456 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c5fe3e55-5e49-4f2c-b4a9-15dce2dc9fed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA1D10F460>]}
+[0m01:04:56.753571 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m01:04:56.925307 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m01:04:57.012122 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m01:04:57.012495 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://models\total_amount_with_tax.sql
+[0m01:04:57.207365 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c5fe3e55-5e49-4f2c-b4a9-15dce2dc9fed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA47776550>]}
+[0m01:04:57.240459 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m01:04:57.241824 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m01:04:57.258058 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c5fe3e55-5e49-4f2c-b4a9-15dce2dc9fed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA4776FD40>]}
+[0m01:04:57.258358 [info ] [MainThread]: Found 1 model, 492 macros
+[0m01:04:57.258889 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c5fe3e55-5e49-4f2c-b4a9-15dce2dc9fed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA48EF0E50>]}
+[0m01:04:57.259764 [info ] [MainThread]: 
+[0m01:04:57.260201 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m01:04:57.260439 [info ] [MainThread]: 
+[0m01:04:57.260833 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m01:04:57.261504 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2'
+[0m01:04:57.304560 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2"
+[0m01:04:57.304816 [debug] [ThreadPool]: On list_POC_DB2: show terse schemas in database POC_DB2
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2"} */
+[0m01:04:57.304985 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:05:00.876978 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 3.572 seconds
+[0m01:05:00.880904 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2_POC_SCHEMA2'
+[0m01:05:00.908823 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2_POC_SCHEMA2"
+[0m01:05:00.909651 [debug] [ThreadPool]: On list_POC_DB2_POC_SCHEMA2: show objects in POC_DB2.POC_SCHEMA2
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2_POC_SCHEMA2"} */;
+[0m01:05:00.910203 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:05:03.826085 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 2.916 seconds
+[0m01:05:03.831623 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c5fe3e55-5e49-4f2c-b4a9-15dce2dc9fed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA4980AD00>]}
+[0m01:05:03.839468 [debug] [Thread-1 (]: Began running node model.poc_dagster.total_amount_with_tax
+[0m01:05:03.840562 [info ] [Thread-1 (]: 1 of 1 START sql table model POC_SCHEMA2.total_amount_with_tax ................. [RUN]
+[0m01:05:03.841983 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.poc_dagster.total_amount_with_tax'
+[0m01:05:03.842681 [debug] [Thread-1 (]: Began compiling node model.poc_dagster.total_amount_with_tax
+[0m01:05:03.859083 [debug] [Thread-1 (]: Writing injected SQL for node "model.poc_dagster.total_amount_with_tax"
+[0m01:05:03.861424 [debug] [Thread-1 (]: Began executing node model.poc_dagster.total_amount_with_tax
+[0m01:05:03.937013 [debug] [Thread-1 (]: Writing runtime sql for node "model.poc_dagster.total_amount_with_tax"
+[0m01:05:03.939864 [debug] [Thread-1 (]: Using snowflake connection "model.poc_dagster.total_amount_with_tax"
+[0m01:05:03.940953 [debug] [Thread-1 (]: On model.poc_dagster.total_amount_with_tax: create or replace transient table POC_DB2.POC_SCHEMA2.total_amount_with_tax
+    
+    
+    
+    as (-- models/total_amount_with_tax.sql
+SELECT
+    id,
+    name,
+    amount,
+    amount * 1.1 AS amount_with_tax
+FROM POC_SCHEMA2.RAW_DATA2
+    )
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "node_id": "model.poc_dagster.total_amount_with_tax"} */;
+[0m01:05:03.941952 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m01:05:10.959641 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 7.018 seconds
+[0m01:05:10.984122 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c5fe3e55-5e49-4f2c-b4a9-15dce2dc9fed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA49CD9FD0>]}
+[0m01:05:10.984610 [info ] [Thread-1 (]: 1 of 1 OK created sql table model POC_SCHEMA2.total_amount_with_tax ............ [[32mSUCCESS 1[0m in 7.14s]
+[0m01:05:10.991746 [debug] [Thread-1 (]: Finished running node model.poc_dagster.total_amount_with_tax
+[0m01:05:10.993636 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m01:05:10.994396 [debug] [MainThread]: Connection 'list_POC_DB2' was left open.
+[0m01:05:10.995084 [debug] [MainThread]: On list_POC_DB2: Close
+[0m01:05:11.223960 [debug] [MainThread]: Connection 'list_POC_DB2_POC_SCHEMA2' was left open.
+[0m01:05:11.224793 [debug] [MainThread]: On list_POC_DB2_POC_SCHEMA2: Close
+[0m01:05:11.450168 [debug] [MainThread]: Connection 'model.poc_dagster.total_amount_with_tax' was left open.
+[0m01:05:11.450885 [debug] [MainThread]: On model.poc_dagster.total_amount_with_tax: Close
+[0m01:05:11.676608 [info ] [MainThread]: 
+[0m01:05:11.678023 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 14.42 seconds (14.42s).
+[0m01:05:11.679898 [debug] [MainThread]: Command end result
+[0m01:05:11.720252 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m01:05:11.724535 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m01:05:11.739113 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m01:05:11.739980 [info ] [MainThread]: 
+[0m01:05:11.740743 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m01:05:11.741534 [info ] [MainThread]: 
+[0m01:05:11.742385 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m01:05:11.744370 [debug] [MainThread]: Command `dbt run` succeeded at 01:05:11.744081 after 15.84 seconds
+[0m01:05:11.745180 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA48F3C9F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA49D69F90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA49D69E50>]}
+[0m01:05:11.745979 [debug] [MainThread]: Flushing usage events
+[0m01:05:13.130427 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:15:11.556816 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024186C86660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024184C85BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002418800FC50>]}
+
+
+============================== 13:15:11.561434 | beab81cc-7f8c-4888-8e53-1a7da4be4f52 ==============================
+[0m13:15:11.561434 [info ] [MainThread]: Running with dbt=1.10.13
+[0m13:15:11.562074 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt test --select Recipe_stageing', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'printer_width': '80', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m13:15:16.727854 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'beab81cc-7f8c-4888-8e53-1a7da4be4f52', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024187390640>]}
+[0m13:15:16.927119 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'beab81cc-7f8c-4888-8e53-1a7da4be4f52', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024186ABF460>]}
+[0m13:15:16.930804 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m13:15:17.970640 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m13:15:20.709232 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m13:15:20.710387 [debug] [MainThread]: Partial parsing: added file: poc_dagster://tests\test_recipe_required_fields.sql
+[0m13:15:21.082159 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.poc_dagster.test_recipe_required_fields' (tests\test_recipe_required_fields.sql) depends on a node named 'Recipe_stageing' in package '' which was not found
+[0m13:15:21.196998 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'beab81cc-7f8c-4888-8e53-1a7da4be4f52', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000241B10D6250>]}
+[0m13:15:21.348065 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m13:15:21.387303 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m13:15:21.492353 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'beab81cc-7f8c-4888-8e53-1a7da4be4f52', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000241B2869220>]}
+[0m13:15:21.493281 [info ] [MainThread]: Found 1 model, 492 macros
+[0m13:15:21.494177 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'beab81cc-7f8c-4888-8e53-1a7da4be4f52', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000241B287DE10>]}
+[0m13:15:21.495495 [warn ] [MainThread]: The selection criterion 'Recipe_stageing' does not match any enabled nodes
+[0m13:15:21.498232 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m13:15:21.499932 [debug] [MainThread]: Command end result
+[0m13:15:21.557968 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m13:15:21.564890 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m13:15:21.577258 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m13:15:21.580036 [debug] [MainThread]: Command `dbt test` succeeded at 13:15:21.579182 after 10.20 seconds
+[0m13:15:21.581285 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000241B283FD40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024187E47B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000241B27EE2D0>]}
+[0m13:15:21.582193 [debug] [MainThread]: Flushing usage events
+[0m13:15:23.172058 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:24:30.413885 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D18AFE6660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D188F89BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D18C36FC50>]}
+
+
+============================== 13:24:30.418509 | 6a591663-7899-4a8f-a1aa-5ed43e18f9c3 ==============================
+[0m13:24:30.418509 [info ] [MainThread]: Running with dbt=1.10.13
+[0m13:24:30.419242 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt run --select Recipe_stageing', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'False', 'log_cache_events': 'False', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m13:24:31.039696 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6a591663-7899-4a8f-a1aa-5ed43e18f9c3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D18B6F0640>]}
+[0m13:24:31.095344 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6a591663-7899-4a8f-a1aa-5ed43e18f9c3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D18AE1F460>]}
+[0m13:24:31.096434 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m13:24:31.251814 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m13:24:31.384082 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 3 files added, 1 files changed.
+[0m13:24:31.384441 [debug] [MainThread]: Partial parsing: added file: poc_dagster://models\schema.yml
+[0m13:24:31.384654 [debug] [MainThread]: Partial parsing: added file: poc_dagster://models\sources.yml
+[0m13:24:31.384841 [debug] [MainThread]: Partial parsing: added file: poc_dagster://models\Recipe_stageing.sql
+[0m13:24:31.385086 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://tests\test_recipe_required_fields.sql
+[0m13:24:31.746532 [error] [MainThread]: Encountered an error:
+Compilation Error
+  dbt found two schema.yml entries for the same resource named Recipe_stageing. Resources and their associated columns may only be described a single time. To fix this, remove the resource entry for Recipe_stageing in one of these files:
+   - models\sources.yml
+  models\schema.yml
+[0m13:24:31.747372 [debug] [MainThread]: Command `dbt run` failed at 13:24:31.747281 after 1.57 seconds
+[0m13:24:31.747602 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D1B6704750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D1B6705F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D1B6B84500>]}
+[0m13:24:31.747833 [debug] [MainThread]: Flushing usage events
+[0m13:24:33.602512 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:24:35.592282 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C2A7656660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C2A55ADBD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C2A89CFC50>]}
+
+
+============================== 13:24:35.596455 | fedbb78d-f1bd-4345-b48a-35cf09cc9c0d ==============================
+[0m13:24:35.596455 [info ] [MainThread]: Running with dbt=1.10.13
+[0m13:24:35.599520 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --select Recipe_stageing', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'log_cache_events': 'False', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m13:24:36.200401 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'fedbb78d-f1bd-4345-b48a-35cf09cc9c0d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C2A7D50640>]}
+[0m13:24:36.254596 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'fedbb78d-f1bd-4345-b48a-35cf09cc9c0d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C2A748F460>]}
+[0m13:24:36.255572 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m13:24:36.411089 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m13:24:36.481898 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 3 files added, 1 files changed.
+[0m13:24:36.482233 [debug] [MainThread]: Partial parsing: added file: poc_dagster://models\Recipe_stageing.sql
+[0m13:24:36.482460 [debug] [MainThread]: Partial parsing: added file: poc_dagster://models\sources.yml
+[0m13:24:36.482651 [debug] [MainThread]: Partial parsing: added file: poc_dagster://models\schema.yml
+[0m13:24:36.482849 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://tests\test_recipe_required_fields.sql
+[0m13:24:36.842071 [error] [MainThread]: Encountered an error:
+Compilation Error
+  dbt found two schema.yml entries for the same resource named Recipe_stageing. Resources and their associated columns may only be described a single time. To fix this, remove the resource entry for Recipe_stageing in one of these files:
+   - models\schema.yml
+  models\sources.yml
+[0m13:24:36.843180 [debug] [MainThread]: Command `dbt test` failed at 13:24:36.843059 after 1.36 seconds
+[0m13:24:36.843455 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C2D2D5C750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C2D2D5DF50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C2D31E4500>]}
+[0m13:24:36.843708 [debug] [MainThread]: Flushing usage events
+[0m13:24:37.658007 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:28:30.343388 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A2040D6660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A2020F5BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A205453C50>]}
+
+
+============================== 13:28:30.348138 | 14c36903-62f0-4dc1-af9b-c41ffd38be12 ==============================
+[0m13:28:30.348138 [info ] [MainThread]: Running with dbt=1.10.13
+[0m13:28:30.348665 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt run --select Recipe_stageing', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'write_json': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m13:28:30.976107 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '14c36903-62f0-4dc1-af9b-c41ffd38be12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A2047D0640>]}
+[0m13:28:31.032922 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '14c36903-62f0-4dc1-af9b-c41ffd38be12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A203F0F460>]}
+[0m13:28:31.034002 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m13:28:31.199563 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m13:28:31.288742 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 2 files added, 1 files changed.
+[0m13:28:31.289120 [debug] [MainThread]: Partial parsing: added file: poc_dagster://models\schema.yml
+[0m13:28:31.289358 [debug] [MainThread]: Partial parsing: added file: poc_dagster://models\sources.yml
+[0m13:28:31.289578 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://tests\test_recipe_required_fields.sql
+[0m13:28:31.492144 [warn ] [MainThread]: [[33mWARNING[0m]: Did not find matching node for patch with name 'Recipe_stageing' in the 'models' section of file 'models\sources.yml'
+[0m13:28:31.589073 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.poc_dagster.test_recipe_required_fields_Recipe_stageing_.cdf88ed35a' (models\sources.yml) depends on a node named 'Recipe_stageing' in package '' which was not found
+[0m13:28:31.630466 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '14c36903-62f0-4dc1-af9b-c41ffd38be12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A22F870D50>]}
+[0m13:28:31.686080 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m13:28:31.687521 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m13:28:31.702724 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '14c36903-62f0-4dc1-af9b-c41ffd38be12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A22F9FDF40>]}
+[0m13:28:31.703012 [info ] [MainThread]: Found 1 model, 2 data tests, 1 source, 492 macros
+[0m13:28:31.703264 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '14c36903-62f0-4dc1-af9b-c41ffd38be12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A22FEA0C90>]}
+[0m13:28:31.703587 [warn ] [MainThread]: The selection criterion 'Recipe_stageing' does not match any enabled nodes
+[0m13:28:31.704661 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m13:28:31.705213 [debug] [MainThread]: Command end result
+[0m13:28:31.716713 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m13:28:31.717958 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m13:28:31.719962 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m13:28:31.720446 [debug] [MainThread]: Command `dbt run` succeeded at 13:28:31.720367 after 1.60 seconds
+[0m13:28:31.720673 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A22FFABD40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A20528BB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A22FEE5E50>]}
+[0m13:28:31.720889 [debug] [MainThread]: Flushing usage events
+[0m13:28:33.130080 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:28:46.757246 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B67B06660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B65AE9BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B68E83C50>]}
+
+
+============================== 13:28:46.761445 | 624894af-624e-458b-b462-433cf1426434 ==============================
+[0m13:28:46.761445 [info ] [MainThread]: Running with dbt=1.10.13
+[0m13:28:46.762014 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt test --select Recipe_stageing', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'printer_width': '80', 'empty': 'None', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True'}
+[0m13:28:47.374169 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '624894af-624e-458b-b462-433cf1426434', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B68200640>]}
+[0m13:28:47.428251 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '624894af-624e-458b-b462-433cf1426434', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B6793F460>]}
+[0m13:28:47.429213 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m13:28:47.594425 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m13:28:47.709684 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m13:28:47.709933 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m13:28:47.739341 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '624894af-624e-458b-b462-433cf1426434', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B120D5A50>]}
+[0m13:28:47.798966 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m13:28:47.800459 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m13:28:47.821473 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '624894af-624e-458b-b462-433cf1426434', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B1376F890>]}
+[0m13:28:47.821819 [info ] [MainThread]: Found 1 model, 2 data tests, 1 source, 492 macros
+[0m13:28:47.822250 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '624894af-624e-458b-b462-433cf1426434', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B135F3310>]}
+[0m13:28:47.822618 [warn ] [MainThread]: The selection criterion 'Recipe_stageing' does not match any enabled nodes
+[0m13:28:47.823587 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m13:28:47.824894 [debug] [MainThread]: Command end result
+[0m13:28:47.836397 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m13:28:47.837619 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m13:28:47.839726 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m13:28:47.840209 [debug] [MainThread]: Command `dbt test` succeeded at 13:28:47.840132 after 1.21 seconds
+[0m13:28:47.840422 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B1379BD40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B68CB7B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B136E7290>]}
+[0m13:28:47.840662 [debug] [MainThread]: Flushing usage events
+[0m13:28:48.634858 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:37:40.575198 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C63C3A6660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C63A301BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C63D71FC50>]}
+
+
+============================== 13:37:40.579018 | 57009845-713c-4c16-981e-647efe0ff369 ==============================
+[0m13:37:40.579018 [info ] [MainThread]: Running with dbt=1.10.13
+[0m13:37:40.579694 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt test --select Recipe_stageing', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True'}
+[0m13:37:41.200631 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '57009845-713c-4c16-981e-647efe0ff369', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C63CAA0640>]}
+[0m13:37:41.255503 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '57009845-713c-4c16-981e-647efe0ff369', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C63C1DF460>]}
+[0m13:37:41.256498 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m13:37:41.425864 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m13:37:41.522915 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 2 files changed.
+[0m13:37:41.523327 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://models\sources.yml
+[0m13:37:41.523580 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://tests\test_recipe_required_fields.sql
+[0m13:37:41.684344 [error] [MainThread]: Encountered an error:
+Compilation Error
+  dbt found two sources with the name "POC_DB2_Recipe_stageing".
+  
+  Since these resources have the same name, dbt will be unable to find the correct resource
+  when looking for source("POC_DB2", "Recipe_stageing").
+  
+  To fix this, change the name of one of these resources:
+  - source.poc_dagster.POC_DB2.Recipe_stageing (models\sources.yml)
+  - source.poc_dagster.POC_DB2.Recipe_stageing (models\schema.yml)
+[0m13:37:41.685213 [debug] [MainThread]: Command `dbt test` failed at 13:37:41.685110 after 1.36 seconds
+[0m13:37:41.685461 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C667CB5650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C667CB5750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C667F448C0>]}
+[0m13:37:41.685688 [debug] [MainThread]: Flushing usage events
+[0m13:37:43.087072 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:59:12.619626 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277D4836660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277D27D5BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277D5BABC50>]}
+
+
+============================== 13:59:12.624542 | 3cf3762d-d5a4-4323-8e45-5882f3c19d79 ==============================
+[0m13:59:12.624542 [info ] [MainThread]: Running with dbt=1.10.13
+[0m13:59:12.625040 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt debug', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'printer_width': '80', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m13:59:12.639096 [info ] [MainThread]: dbt version: 1.10.13
+[0m13:59:12.639436 [info ] [MainThread]: python version: 3.13.5
+[0m13:59:12.639764 [info ] [MainThread]: python path: C:\Users\Sanad Hamad\AppData\Local\Programs\Python\Python313\python.exe
+[0m13:59:12.640370 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m13:59:13.138904 [info ] [MainThread]: Using profiles dir at C:\Users\Sanad Hamad\.dbt
+[0m13:59:13.148220 [info ] [MainThread]: Using profiles.yml file at C:\Users\Sanad Hamad\.dbt\profiles.yml
+[0m13:59:13.149290 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\dbt_project.yml
+[0m13:59:13.151514 [info ] [MainThread]: adapter type: snowflake
+[0m13:59:13.153611 [info ] [MainThread]: adapter version: 1.10.2
+[0m13:59:13.242582 [info ] [MainThread]: Configuration:
+[0m13:59:13.243274 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:59:13.243761 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:59:13.244225 [info ] [MainThread]: Required dependencies:
+[0m13:59:13.244577 [debug] [MainThread]: Executing "git --help"
+[0m13:59:13.266599 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:59:13.266914 [debug] [MainThread]: STDERR: "b''"
+[0m13:59:13.267176 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:59:13.267564 [info ] [MainThread]: Connection:
+[0m13:59:13.267903 [info ] [MainThread]:   account: cksytio-jt18874
+[0m13:59:13.268223 [info ] [MainThread]:   user: SANAD99
+[0m13:59:13.268415 [info ] [MainThread]:   database: POC_DB2
+[0m13:59:13.268589 [info ] [MainThread]:   warehouse: POC_WH2
+[0m13:59:13.268787 [info ] [MainThread]:   role: SYSADMIN
+[0m13:59:13.268962 [info ] [MainThread]:   schema: POC_SCHEMA2
+[0m13:59:13.269129 [info ] [MainThread]:   authenticator: None
+[0m13:59:13.269408 [info ] [MainThread]:   oauth_client_id: None
+[0m13:59:13.269623 [info ] [MainThread]:   query_tag: None
+[0m13:59:13.269862 [info ] [MainThread]:   client_session_keep_alive: False
+[0m13:59:13.270132 [info ] [MainThread]:   host: None
+[0m13:59:13.270423 [info ] [MainThread]:   port: None
+[0m13:59:13.270649 [info ] [MainThread]:   proxy_host: None
+[0m13:59:13.270816 [info ] [MainThread]:   proxy_port: None
+[0m13:59:13.271032 [info ] [MainThread]:   protocol: None
+[0m13:59:13.271228 [info ] [MainThread]:   connect_retries: 1
+[0m13:59:13.271388 [info ] [MainThread]:   connect_timeout: None
+[0m13:59:13.271553 [info ] [MainThread]:   retry_on_database_errors: False
+[0m13:59:13.271712 [info ] [MainThread]:   retry_all: False
+[0m13:59:13.271866 [info ] [MainThread]:   insecure_mode: False
+[0m13:59:13.272020 [info ] [MainThread]:   reuse_connections: True
+[0m13:59:13.272172 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m13:59:13.272482 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m13:59:13.476411 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m13:59:17.159054 [debug] [MainThread]: Using snowflake connection "debug"
+[0m13:59:17.159627 [debug] [MainThread]: On debug: select 1 as id
+[0m13:59:17.160143 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:59:19.215066 [debug] [MainThread]: SQL status: SUCCESS 1 in 2.055 seconds
+[0m13:59:19.217033 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:59:19.218250 [info ] [MainThread]: [32mAll checks passed![0m
+[0m13:59:19.220316 [debug] [MainThread]: Command `dbt debug` succeeded at 13:59:19.220069 after 6.83 seconds
+[0m13:59:19.220858 [debug] [MainThread]: Connection 'debug' was left open.
+[0m13:59:19.221369 [debug] [MainThread]: On debug: Close
+[0m13:59:19.563901 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277FFF02C40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027780086570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277D32DDAE0>]}
+[0m13:59:19.564738 [debug] [MainThread]: Flushing usage events
+[0m13:59:21.134838 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:59:23.274395 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B7AA26660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B78949BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B7BDAFC50>]}
+
+
+============================== 13:59:23.278130 | 442fb223-1557-441f-8234-2b6395630ed0 ==============================
+[0m13:59:23.278130 [info ] [MainThread]: Running with dbt=1.10.13
+[0m13:59:23.278721 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --select test_recipe_required_fields', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'printer_width': '80', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m13:59:23.900934 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '442fb223-1557-441f-8234-2b6395630ed0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B7B130640>]}
+[0m13:59:23.956808 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '442fb223-1557-441f-8234-2b6395630ed0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B7A85F460>]}
+[0m13:59:23.957839 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m13:59:24.117570 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m13:59:24.205803 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 3 files changed.
+[0m13:59:24.206246 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://models\schema.yml
+[0m13:59:24.206498 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://models\sources.yml
+[0m13:59:24.206686 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://tests\test_recipe_required_fields.sql
+[0m13:59:24.419994 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '442fb223-1557-441f-8234-2b6395630ed0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B265E1850>]}
+[0m13:59:24.468166 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m13:59:24.469584 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m13:59:24.490729 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '442fb223-1557-441f-8234-2b6395630ed0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B267BDF40>]}
+[0m13:59:24.491025 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 492 macros
+[0m13:59:24.491336 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '442fb223-1557-441f-8234-2b6395630ed0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B26A01470>]}
+[0m13:59:24.492178 [info ] [MainThread]: 
+[0m13:59:24.492509 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m13:59:24.493258 [info ] [MainThread]: 
+[0m13:59:24.493717 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m13:59:24.494776 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2_POC_SCHEMA2'
+[0m13:59:24.535688 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2_POC_SCHEMA2"
+[0m13:59:24.535961 [debug] [ThreadPool]: On list_POC_DB2_POC_SCHEMA2: show objects in POC_DB2.POC_SCHEMA2
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2_POC_SCHEMA2"} */;
+[0m13:59:24.536136 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:59:25.503212 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 0.967 seconds
+[0m13:59:25.511666 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '442fb223-1557-441f-8234-2b6395630ed0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B26B9F380>]}
+[0m13:59:25.520908 [debug] [Thread-1 (]: Began running node test.poc_dagster.test_recipe_required_fields
+[0m13:59:25.521972 [info ] [Thread-1 (]: 1 of 1 START test test_recipe_required_fields .................................. [RUN]
+[0m13:59:25.523346 [debug] [Thread-1 (]: Acquiring new snowflake connection 'test.poc_dagster.test_recipe_required_fields'
+[0m13:59:25.524270 [debug] [Thread-1 (]: Began compiling node test.poc_dagster.test_recipe_required_fields
+[0m13:59:25.549024 [debug] [Thread-1 (]: Writing injected SQL for node "test.poc_dagster.test_recipe_required_fields"
+[0m13:59:25.552596 [debug] [Thread-1 (]: Began executing node test.poc_dagster.test_recipe_required_fields
+[0m13:59:25.609177 [debug] [Thread-1 (]: Writing runtime sql for node "test.poc_dagster.test_recipe_required_fields"
+[0m13:59:25.615559 [debug] [Thread-1 (]: Using snowflake connection "test.poc_dagster.test_recipe_required_fields"
+[0m13:59:25.616609 [debug] [Thread-1 (]: On test.poc_dagster.test_recipe_required_fields: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Fails if any required field is NULL or blank
+SELECT *
+FROM POC_DB2.POC_SCHEMA2.Recipe_stageing
+WHERE
+      Recipe IS NULL OR TRIM(Recipe) = ''
+   OR Ingredient IS NULL OR TRIM(Ingredient) = ''
+   OR Quantity IS NULL
+   OR Unit IS NULL OR TRIM(Unit) = ''
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "node_id": "test.poc_dagster.test_recipe_required_fields"} */;
+[0m13:59:25.617472 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m13:59:26.674403 [debug] [Thread-1 (]: Snowflake adapter: Snowflake query id: 01bf8c93-0000-9f91-0000-d4790001228a
+[0m13:59:26.674750 [debug] [Thread-1 (]: Snowflake adapter: Snowflake error: 001003 (42000): SQL compilation error:
+syntax error line 16 at position 154 unexpected ';'.
+[0m13:59:26.689605 [debug] [Thread-1 (]: Database Error in test test_recipe_required_fields (tests\test_recipe_required_fields.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 16 at position 154 unexpected ';'.
+  compiled code at target\run\poc_dagster\tests\test_recipe_required_fields.sql
+[0m13:59:26.690033 [error] [Thread-1 (]: 1 of 1 ERROR test_recipe_required_fields ....................................... [[31mERROR[0m in 1.17s]
+[0m13:59:26.690665 [debug] [Thread-1 (]: Finished running node test.poc_dagster.test_recipe_required_fields
+[0m13:59:26.691398 [debug] [Thread-4 (]: Marking all children of 'test.poc_dagster.test_recipe_required_fields' to be skipped because of status 'error'.  Reason: Database Error in test test_recipe_required_fields (tests\test_recipe_required_fields.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 16 at position 154 unexpected ';'.
+  compiled code at target\run\poc_dagster\tests\test_recipe_required_fields.sql.
+[0m13:59:26.694033 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:59:26.694278 [debug] [MainThread]: Connection 'list_POC_DB2_POC_SCHEMA2' was left open.
+[0m13:59:26.694594 [debug] [MainThread]: On list_POC_DB2_POC_SCHEMA2: Close
+[0m13:59:26.919454 [debug] [MainThread]: Connection 'test.poc_dagster.test_recipe_required_fields' was left open.
+[0m13:59:26.920344 [debug] [MainThread]: On test.poc_dagster.test_recipe_required_fields: Close
+[0m13:59:27.144003 [info ] [MainThread]: 
+[0m13:59:27.145123 [info ] [MainThread]: Finished running 1 test in 0 hours 0 minutes and 2.65 seconds (2.65s).
+[0m13:59:27.146605 [debug] [MainThread]: Command end result
+[0m13:59:27.162401 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m13:59:27.163760 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m13:59:27.167876 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m13:59:27.168076 [info ] [MainThread]: 
+[0m13:59:27.168421 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m13:59:27.168782 [info ] [MainThread]: 
+[0m13:59:27.169243 [error] [MainThread]: [31mFailure in test test_recipe_required_fields (tests\test_recipe_required_fields.sql)[0m
+[0m13:59:27.169650 [error] [MainThread]:   Database Error in test test_recipe_required_fields (tests\test_recipe_required_fields.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 16 at position 154 unexpected ';'.
+  compiled code at target\run\poc_dagster\tests\test_recipe_required_fields.sql
+[0m13:59:27.170062 [info ] [MainThread]: 
+[0m13:59:27.170469 [info ] [MainThread]:   compiled code at target\compiled\poc_dagster\tests\test_recipe_required_fields.sql
+[0m13:59:27.170780 [info ] [MainThread]: 
+[0m13:59:27.171110 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m13:59:27.171736 [debug] [MainThread]: Command `dbt test` failed at 13:59:27.171653 after 3.99 seconds
+[0m13:59:27.171964 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B7BBE7B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B2784D020>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029B2784CEC0>]}
+[0m13:59:27.172175 [debug] [MainThread]: Flushing usage events
+[0m13:59:28.442233 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:00:14.660249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DDC256660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DDA1F9BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DDD5CFC50>]}
+
+
+============================== 14:00:14.666062 | 5e753873-c375-4af7-9c06-2749f3ee9d6e ==============================
+[0m14:00:14.666062 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:00:14.666892 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --select test_recipe_required_fields', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'printer_width': '80', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m14:00:15.272121 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '5e753873-c375-4af7-9c06-2749f3ee9d6e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DDC950640>]}
+[0m14:00:15.328823 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '5e753873-c375-4af7-9c06-2749f3ee9d6e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DDC08F460>]}
+[0m14:00:15.330080 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m14:00:15.494867 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m14:00:15.601884 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m14:00:15.602263 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://tests\test_recipe_required_fields.sql
+[0m14:00:15.735835 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '5e753873-c375-4af7-9c06-2749f3ee9d6e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020D868C9F50>]}
+[0m14:00:15.783622 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:00:15.785009 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:00:15.807204 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '5e753873-c375-4af7-9c06-2749f3ee9d6e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020D880FD4F0>]}
+[0m14:00:15.807499 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 492 macros
+[0m14:00:15.807881 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5e753873-c375-4af7-9c06-2749f3ee9d6e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020D880625F0>]}
+[0m14:00:15.809023 [info ] [MainThread]: 
+[0m14:00:15.809365 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:00:15.809590 [info ] [MainThread]: 
+[0m14:00:15.809907 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m14:00:15.810646 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2_POC_SCHEMA2'
+[0m14:00:15.852586 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2_POC_SCHEMA2"
+[0m14:00:15.852853 [debug] [ThreadPool]: On list_POC_DB2_POC_SCHEMA2: show objects in POC_DB2.POC_SCHEMA2
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2_POC_SCHEMA2"} */;
+[0m14:00:15.853030 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:00:17.164155 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 1.311 seconds
+[0m14:00:17.169673 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5e753873-c375-4af7-9c06-2749f3ee9d6e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020D87F19B20>]}
+[0m14:00:17.176195 [debug] [Thread-1 (]: Began running node test.poc_dagster.test_recipe_required_fields
+[0m14:00:17.177068 [info ] [Thread-1 (]: 1 of 1 START test test_recipe_required_fields .................................. [RUN]
+[0m14:00:17.178184 [debug] [Thread-1 (]: Acquiring new snowflake connection 'test.poc_dagster.test_recipe_required_fields'
+[0m14:00:17.178880 [debug] [Thread-1 (]: Began compiling node test.poc_dagster.test_recipe_required_fields
+[0m14:00:17.192554 [debug] [Thread-1 (]: Writing injected SQL for node "test.poc_dagster.test_recipe_required_fields"
+[0m14:00:17.194547 [debug] [Thread-1 (]: Began executing node test.poc_dagster.test_recipe_required_fields
+[0m14:00:17.263568 [debug] [Thread-1 (]: Writing runtime sql for node "test.poc_dagster.test_recipe_required_fields"
+[0m14:00:17.266373 [debug] [Thread-1 (]: Using snowflake connection "test.poc_dagster.test_recipe_required_fields"
+[0m14:00:17.267361 [debug] [Thread-1 (]: On test.poc_dagster.test_recipe_required_fields: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Fails if any required field is NULL or blank
+SELECT *
+FROM POC_DB2.POC_SCHEMA2.Recipe_stageing
+WHERE
+      Recipe IS NULL OR TRIM(Recipe) = ''
+   OR Ingredient IS NULL OR TRIM(Ingredient) = ''
+   OR Quantity IS NULL
+   OR Unit IS NULL OR TRIM(Unit) = ''
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "node_id": "test.poc_dagster.test_recipe_required_fields"} */
+[0m14:00:17.268266 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:00:21.704486 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 4.436 seconds
+[0m14:00:21.717264 [info ] [Thread-1 (]: 1 of 1 PASS test_recipe_required_fields ........................................ [[32mPASS[0m in 4.54s]
+[0m14:00:21.718032 [debug] [Thread-1 (]: Finished running node test.poc_dagster.test_recipe_required_fields
+[0m14:00:21.719092 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:00:21.719310 [debug] [MainThread]: Connection 'list_POC_DB2_POC_SCHEMA2' was left open.
+[0m14:00:21.719744 [debug] [MainThread]: On list_POC_DB2_POC_SCHEMA2: Close
+[0m14:00:21.949168 [debug] [MainThread]: Connection 'test.poc_dagster.test_recipe_required_fields' was left open.
+[0m14:00:21.949962 [debug] [MainThread]: On test.poc_dagster.test_recipe_required_fields: Close
+[0m14:00:22.179759 [info ] [MainThread]: 
+[0m14:00:22.180806 [info ] [MainThread]: Finished running 1 test in 0 hours 0 minutes and 6.37 seconds (6.37s).
+[0m14:00:22.182467 [debug] [MainThread]: Command end result
+[0m14:00:22.207670 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:00:22.209049 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:00:22.222807 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m14:00:22.223266 [info ] [MainThread]: 
+[0m14:00:22.223846 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:00:22.224602 [info ] [MainThread]: 
+[0m14:00:22.225479 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m14:00:22.227474 [debug] [MainThread]: Command `dbt test` succeeded at 14:00:22.227197 after 7.71 seconds
+[0m14:00:22.228268 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DDD407B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020D88E1BB70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020D88E1BCD0>]}
+[0m14:00:22.229053 [debug] [MainThread]: Flushing usage events
+[0m14:00:23.861817 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:03:04.480045 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002644A346660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000264482E5BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002644B6BFC50>]}
+
+
+============================== 14:03:04.485234 | 08bcdc7a-81d1-41d6-8f58-59a9dd88f872 ==============================
+[0m14:03:04.485234 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:03:04.485948 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --select source:Recipe_stageing', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m14:03:05.100042 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '08bcdc7a-81d1-41d6-8f58-59a9dd88f872', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002644AA40640>]}
+[0m14:03:05.154702 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '08bcdc7a-81d1-41d6-8f58-59a9dd88f872', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002644A17F460>]}
+[0m14:03:05.155660 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m14:03:05.311767 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m14:03:05.434383 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m14:03:05.434797 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://models\schema.yml
+[0m14:03:05.510525 [error] [MainThread]: Encountered an error:
+Compilation Error
+  dbt found two sources with the name "POC_DB2_Recipe_stageing".
+  
+  Since these resources have the same name, dbt will be unable to find the correct resource
+  when looking for source("POC_DB2", "Recipe_stageing").
+  
+  To fix this, change the name of one of these resources:
+  - source.poc_dagster.POC_DB2.Recipe_stageing (models\schema.yml)
+  - source.poc_dagster.POC_DB2.Recipe_stageing (models\sources.yml)
+[0m14:03:05.511323 [debug] [MainThread]: Command `dbt test` failed at 14:03:05.511238 after 1.26 seconds
+[0m14:03:05.511548 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000264747D7D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000264747D5350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000264747CED50>]}
+[0m14:03:05.511792 [debug] [MainThread]: Flushing usage events
+[0m14:03:06.663266 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:07:03.793022 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA2AFC6660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA28F3DBD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA2C343C50>]}
+
+
+============================== 14:07:03.800221 | eb83d91d-d5e1-4429-8303-5edfc2c09f9a ==============================
+[0m14:07:03.800221 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:07:03.801085 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt test --select source:Recipe_stageing', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'None', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m14:07:04.417419 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'eb83d91d-d5e1-4429-8303-5edfc2c09f9a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA2B6C0640>]}
+[0m14:07:04.471738 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'eb83d91d-d5e1-4429-8303-5edfc2c09f9a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA2ADFF460>]}
+[0m14:07:04.472913 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m14:07:04.631897 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m14:07:04.714049 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m14:07:04.714491 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://models\sources.yml
+[0m14:07:05.006275 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'eb83d91d-d5e1-4429-8303-5edfc2c09f9a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA554DBD50>]}
+[0m14:07:05.060476 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:07:05.061907 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:07:05.083146 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'eb83d91d-d5e1-4429-8303-5edfc2c09f9a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA56E8C410>]}
+[0m14:07:05.083461 [info ] [MainThread]: Found 1 model, 2 data tests, 1 source, 492 macros
+[0m14:07:05.083758 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'eb83d91d-d5e1-4429-8303-5edfc2c09f9a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA56E033F0>]}
+[0m14:07:05.084188 [warn ] [MainThread]: The selection criterion 'source:Recipe_stageing' does not match any enabled nodes
+[0m14:07:05.084969 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m14:07:05.085424 [debug] [MainThread]: Command end result
+[0m14:07:05.096830 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:07:05.098081 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:07:05.100110 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m14:07:05.100601 [debug] [MainThread]: Command `dbt test` succeeded at 14:07:05.100525 after 1.53 seconds
+[0m14:07:05.100819 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA56AC71E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA2C177B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA56BEAF90>]}
+[0m14:07:05.101044 [debug] [MainThread]: Flushing usage events
+[0m14:07:06.524734 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:08:27.612053 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020348A26660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020346989BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020349DAFC50>]}
+
+
+============================== 14:08:27.616037 | 5c914881-d111-420a-85b5-7832ca4e3b3e ==============================
+[0m14:08:27.616037 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:08:27.616577 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --select source:POC_DB2.Recipe_stageing', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'write_json': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m14:08:28.218374 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '5c914881-d111-420a-85b5-7832ca4e3b3e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020349130640>]}
+[0m14:08:28.275199 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '5c914881-d111-420a-85b5-7832ca4e3b3e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002034885F460>]}
+[0m14:08:28.276135 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m14:08:28.433468 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m14:08:28.541008 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:08:28.541263 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:08:28.573461 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '5c914881-d111-420a-85b5-7832ca4e3b3e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020372E79950>]}
+[0m14:08:28.630190 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:08:28.631540 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:08:28.652260 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '5c914881-d111-420a-85b5-7832ca4e3b3e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020374527890>]}
+[0m14:08:28.652560 [info ] [MainThread]: Found 1 model, 2 data tests, 1 source, 492 macros
+[0m14:08:28.652823 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5c914881-d111-420a-85b5-7832ca4e3b3e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203745D0D70>]}
+[0m14:08:28.653822 [info ] [MainThread]: 
+[0m14:08:28.654164 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:08:28.654403 [info ] [MainThread]: 
+[0m14:08:28.654746 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m14:08:28.655542 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2_POC_SCHEMA2'
+[0m14:08:28.695984 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2_POC_SCHEMA2"
+[0m14:08:28.696230 [debug] [ThreadPool]: On list_POC_DB2_POC_SCHEMA2: show objects in POC_DB2.POC_SCHEMA2
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2_POC_SCHEMA2"} */;
+[0m14:08:28.696396 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:08:29.893038 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 1.197 seconds
+[0m14:08:29.896445 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5c914881-d111-420a-85b5-7832ca4e3b3e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203749442C0>]}
+[0m14:08:29.902496 [debug] [Thread-1 (]: Began running node test.poc_dagster.source_test_recipe_required_fields_POC_DB2_Recipe_stageing_.01843e7f05
+[0m14:08:29.903388 [info ] [Thread-1 (]: 1 of 2 START test source_test_recipe_required_fields_POC_DB2_Recipe_stageing_ .. [RUN]
+[0m14:08:29.904514 [debug] [Thread-1 (]: Acquiring new snowflake connection 'test.poc_dagster.source_test_recipe_required_fields_POC_DB2_Recipe_stageing_.01843e7f05'
+[0m14:08:29.905167 [debug] [Thread-1 (]: Began compiling node test.poc_dagster.source_test_recipe_required_fields_POC_DB2_Recipe_stageing_.01843e7f05
+[0m14:08:29.977935 [debug] [Thread-1 (]: Compilation Error in test source_test_recipe_required_fields_POC_DB2_Recipe_stageing_ (models\sources.yml)
+  'test_test_recipe_required_fields' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps".
+[0m14:08:29.979278 [error] [Thread-1 (]: 1 of 2 ERROR source_test_recipe_required_fields_POC_DB2_Recipe_stageing_ ....... [[31mERROR[0m in 0.07s]
+[0m14:08:29.980839 [debug] [Thread-1 (]: Finished running node test.poc_dagster.source_test_recipe_required_fields_POC_DB2_Recipe_stageing_.01843e7f05
+[0m14:08:29.981997 [debug] [Thread-1 (]: Began running node test.poc_dagster.test_recipe_required_fields
+[0m14:08:29.983263 [debug] [Thread-4 (]: Marking all children of 'test.poc_dagster.source_test_recipe_required_fields_POC_DB2_Recipe_stageing_.01843e7f05' to be skipped because of status 'error'.  Reason: Compilation Error in test source_test_recipe_required_fields_POC_DB2_Recipe_stageing_ (models\sources.yml)
+  'test_test_recipe_required_fields' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps"..
+[0m14:08:29.984300 [info ] [Thread-1 (]: 2 of 2 START test test_recipe_required_fields .................................. [RUN]
+[0m14:08:29.987057 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.poc_dagster.source_test_recipe_required_fields_POC_DB2_Recipe_stageing_.01843e7f05, now test.poc_dagster.test_recipe_required_fields)
+[0m14:08:29.987926 [debug] [Thread-1 (]: Began compiling node test.poc_dagster.test_recipe_required_fields
+[0m14:08:29.993631 [debug] [Thread-1 (]: Writing injected SQL for node "test.poc_dagster.test_recipe_required_fields"
+[0m14:08:29.995793 [debug] [Thread-1 (]: Began executing node test.poc_dagster.test_recipe_required_fields
+[0m14:08:30.054853 [debug] [Thread-1 (]: Writing runtime sql for node "test.poc_dagster.test_recipe_required_fields"
+[0m14:08:30.057879 [debug] [Thread-1 (]: Using snowflake connection "test.poc_dagster.test_recipe_required_fields"
+[0m14:08:30.058830 [debug] [Thread-1 (]: On test.poc_dagster.test_recipe_required_fields: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Fails if any required field is NULL or blank
+SELECT *
+FROM POC_DB2.POC_SCHEMA2.Recipe_stageing
+WHERE
+      Recipe IS NULL OR TRIM(Recipe) = ''
+   OR Ingredient IS NULL OR TRIM(Ingredient) = ''
+   OR Quantity IS NULL
+   OR Unit IS NULL OR TRIM(Unit) = ''
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "node_id": "test.poc_dagster.test_recipe_required_fields"} */
+[0m14:08:30.059705 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:08:30.722516 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.663 seconds
+[0m14:08:30.734728 [info ] [Thread-1 (]: 2 of 2 PASS test_recipe_required_fields ........................................ [[32mPASS[0m in 0.75s]
+[0m14:08:30.735525 [debug] [Thread-1 (]: Finished running node test.poc_dagster.test_recipe_required_fields
+[0m14:08:30.737102 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:08:30.737760 [debug] [MainThread]: Connection 'list_POC_DB2_POC_SCHEMA2' was left open.
+[0m14:08:30.738311 [debug] [MainThread]: On list_POC_DB2_POC_SCHEMA2: Close
+[0m14:08:30.960082 [debug] [MainThread]: Connection 'test.poc_dagster.test_recipe_required_fields' was left open.
+[0m14:08:30.960789 [debug] [MainThread]: On test.poc_dagster.test_recipe_required_fields: Close
+[0m14:08:31.184216 [info ] [MainThread]: 
+[0m14:08:31.185465 [info ] [MainThread]: Finished running 2 data tests in 0 hours 0 minutes and 2.53 seconds (2.53s).
+[0m14:08:31.187160 [debug] [MainThread]: Command end result
+[0m14:08:31.202846 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:08:31.204116 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:08:31.208297 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m14:08:31.208485 [info ] [MainThread]: 
+[0m14:08:31.208947 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m14:08:31.209484 [info ] [MainThread]: 
+[0m14:08:31.210112 [error] [MainThread]: [31mFailure in test source_test_recipe_required_fields_POC_DB2_Recipe_stageing_ (models\sources.yml)[0m
+[0m14:08:31.210378 [error] [MainThread]:   Compilation Error in test source_test_recipe_required_fields_POC_DB2_Recipe_stageing_ (models\sources.yml)
+  'test_test_recipe_required_fields' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps".
+[0m14:08:31.210687 [info ] [MainThread]: 
+[0m14:08:31.211279 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=2
+[0m14:08:31.211898 [debug] [MainThread]: Command `dbt test` failed at 14:08:31.211816 after 3.76 seconds
+[0m14:08:31.212125 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020349BE7B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203752DFEE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020375538050>]}
+[0m14:08:31.212363 [debug] [MainThread]: Flushing usage events
+[0m14:08:32.584852 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:13:18.978264 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002339B7A6660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233996D5BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002339CB1FC50>]}
+
+
+============================== 14:13:18.982940 | 155297e0-1a9f-4e74-8710-3ae550b68bae ==============================
+[0m14:13:18.982940 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:13:18.983468 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --select source:POC_DB2.Recipe_stageing', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'None', 'printer_width': '80', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m14:13:19.605512 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '155297e0-1a9f-4e74-8710-3ae550b68bae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002339BEA0640>]}
+[0m14:13:19.661149 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '155297e0-1a9f-4e74-8710-3ae550b68bae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002339B5DF460>]}
+[0m14:13:19.662733 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m14:13:19.829016 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m14:13:19.962808 [debug] [MainThread]: Partial parsing enabled: 1 files deleted, 1 files added, 1 files changed.
+[0m14:13:19.963182 [debug] [MainThread]: Partial parsing: added file: poc_dagster://macros\tests\test_recipe_required_fields.sql
+[0m14:13:19.963452 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://models\sources.yml
+[0m14:13:19.963611 [debug] [MainThread]: Partial parsing: deleted file: poc_dagster://tests\test_recipe_required_fields.sql
+[0m14:13:20.187543 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '155297e0-1a9f-4e74-8710-3ae550b68bae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233C5C19A50>]}
+[0m14:13:20.235500 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:13:20.236892 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:13:20.263358 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '155297e0-1a9f-4e74-8710-3ae550b68bae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233C727E3F0>]}
+[0m14:13:20.263670 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 493 macros
+[0m14:13:20.263974 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '155297e0-1a9f-4e74-8710-3ae550b68bae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233C74ED010>]}
+[0m14:13:20.264948 [info ] [MainThread]: 
+[0m14:13:20.265265 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:13:20.265559 [info ] [MainThread]: 
+[0m14:13:20.265909 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m14:13:20.266627 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2_POC_SCHEMA2'
+[0m14:13:20.305877 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2_POC_SCHEMA2"
+[0m14:13:20.306134 [debug] [ThreadPool]: On list_POC_DB2_POC_SCHEMA2: show objects in POC_DB2.POC_SCHEMA2
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2_POC_SCHEMA2"} */;
+[0m14:13:20.306310 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:13:21.624075 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 1.318 seconds
+[0m14:13:21.630260 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '155297e0-1a9f-4e74-8710-3ae550b68bae', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233C755FC70>]}
+[0m14:13:21.639196 [debug] [Thread-1 (]: Began running node test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca
+[0m14:13:21.640222 [info ] [Thread-1 (]: 1 of 1 START test source_recipe_required_fields_POC_DB2_Recipe_stageing_ ....... [RUN]
+[0m14:13:21.641558 [debug] [Thread-1 (]: Acquiring new snowflake connection 'test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca'
+[0m14:13:21.642395 [debug] [Thread-1 (]: Began compiling node test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca
+[0m14:13:21.661455 [debug] [Thread-1 (]: Writing injected SQL for node "test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca"
+[0m14:13:21.665053 [debug] [Thread-1 (]: Began executing node test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca
+[0m14:13:21.725764 [debug] [Thread-1 (]: Writing runtime sql for node "test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca"
+[0m14:13:21.732228 [debug] [Thread-1 (]: Using snowflake connection "test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca"
+[0m14:13:21.733517 [debug] [Thread-1 (]: On test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+
+SELECT *
+FROM POC_DB2.POC_SCHEMA2.Recipe_stageing
+WHERE
+      Recipe IS NULL OR TRIM(Recipe) = ''
+   OR Ingredient IS NULL OR TRIM(Ingredient) = ''
+   OR Quantity IS NULL
+   OR Unit IS NULL OR TRIM(Unit) = ''
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "node_id": "test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca"} */
+[0m14:13:21.734779 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:13:22.377875 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.643 seconds
+[0m14:13:22.390675 [info ] [Thread-1 (]: 1 of 1 PASS source_recipe_required_fields_POC_DB2_Recipe_stageing_ ............. [[32mPASS[0m in 0.75s]
+[0m14:13:22.391537 [debug] [Thread-1 (]: Finished running node test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca
+[0m14:13:22.393571 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:13:22.394349 [debug] [MainThread]: Connection 'list_POC_DB2_POC_SCHEMA2' was left open.
+[0m14:13:22.395082 [debug] [MainThread]: On list_POC_DB2_POC_SCHEMA2: Close
+[0m14:13:22.622621 [debug] [MainThread]: Connection 'test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca' was left open.
+[0m14:13:22.623717 [debug] [MainThread]: On test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca: Close
+[0m14:13:22.851805 [info ] [MainThread]: 
+[0m14:13:22.857871 [info ] [MainThread]: Finished running 1 test in 0 hours 0 minutes and 2.59 seconds (2.59s).
+[0m14:13:22.859430 [debug] [MainThread]: Command end result
+[0m14:13:22.878725 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:13:22.880095 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:13:22.884593 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m14:13:22.884793 [info ] [MainThread]: 
+[0m14:13:22.885424 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:13:22.886015 [info ] [MainThread]: 
+[0m14:13:22.886582 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m14:13:22.888478 [debug] [MainThread]: Command `dbt test` succeeded at 14:13:22.888223 after 4.11 seconds
+[0m14:13:22.889369 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002339C95BB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233C834CE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233C834CB50>]}
+[0m14:13:22.890160 [debug] [MainThread]: Flushing usage events
+[0m14:13:24.349554 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:51:06.115979 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002386C962900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002386A889E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002386DCEFC50>]}
+
+
+============================== 14:51:06.119777 | 99fb24c0-9186-4a5f-9ac9-861f26eccccc ==============================
+[0m14:51:06.119777 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:51:06.120171 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --select Recipe_stageing', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'use_experimental_parser': 'False', 'printer_width': '80', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'static_parser': 'True', 'write_json': 'True'}
+[0m14:51:06.765726 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '99fb24c0-9186-4a5f-9ac9-861f26eccccc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002386D070640>]}
+[0m14:51:06.821557 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '99fb24c0-9186-4a5f-9ac9-861f26eccccc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002386C7AF790>]}
+[0m14:51:06.822614 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m14:51:06.980071 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m14:51:07.079795 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:51:07.080076 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:51:07.109342 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '99fb24c0-9186-4a5f-9ac9-861f26eccccc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023816EF7C50>]}
+[0m14:51:07.161125 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:51:07.162769 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:51:07.190100 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '99fb24c0-9186-4a5f-9ac9-861f26eccccc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000238185B3890>]}
+[0m14:51:07.190434 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 493 macros
+[0m14:51:07.190668 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '99fb24c0-9186-4a5f-9ac9-861f26eccccc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023818640AD0>]}
+[0m14:51:07.191018 [warn ] [MainThread]: The selection criterion 'Recipe_stageing' does not match any enabled nodes
+[0m14:51:07.191746 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m14:51:07.192966 [debug] [MainThread]: Command end result
+[0m14:51:07.205388 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:51:07.206827 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:51:07.209006 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m14:51:07.209518 [debug] [MainThread]: Command `dbt test` succeeded at 14:51:07.209440 after 1.19 seconds
+[0m14:51:07.209749 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023816FB1640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002386DB2FB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000238184F3C50>]}
+[0m14:51:07.209971 [debug] [MainThread]: Flushing usage events
+[0m14:51:08.549936 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:52:26.036844 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214C3CA2900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214C1BC9E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214C502FC50>]}
+
+
+============================== 14:52:26.041572 | 5a2f8fc2-b2e3-40c2-a27d-556ede849dba ==============================
+[0m14:52:26.041572 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:52:26.042061 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --select Recipe_stageing', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'empty': 'None', 'log_cache_events': 'False', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m14:52:26.682652 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '5a2f8fc2-b2e3-40c2-a27d-556ede849dba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214C43B0640>]}
+[0m14:52:26.737895 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '5a2f8fc2-b2e3-40c2-a27d-556ede849dba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214C3AEF790>]}
+[0m14:52:26.739241 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m14:52:26.898385 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m14:52:26.983824 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:52:26.984097 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:52:27.012595 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '5a2f8fc2-b2e3-40c2-a27d-556ede849dba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214EE107C50>]}
+[0m14:52:27.062786 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:52:27.064270 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:52:27.088168 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '5a2f8fc2-b2e3-40c2-a27d-556ede849dba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214EF7C3890>]}
+[0m14:52:27.088494 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 493 macros
+[0m14:52:27.088747 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5a2f8fc2-b2e3-40c2-a27d-556ede849dba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214EF850AD0>]}
+[0m14:52:27.089124 [warn ] [MainThread]: The selection criterion 'Recipe_stageing' does not match any enabled nodes
+[0m14:52:27.089872 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m14:52:27.091187 [debug] [MainThread]: Command end result
+[0m14:52:27.103232 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m14:52:27.105011 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m14:52:27.107418 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m14:52:27.107925 [debug] [MainThread]: Command `dbt test` succeeded at 14:52:27.107847 after 1.19 seconds
+[0m14:52:27.108153 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214EE1C1640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214C4E6FB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000214EF703C50>]}
+[0m14:52:27.108403 [debug] [MainThread]: Flushing usage events
+[0m14:52:28.284661 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:00:11.331478 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B0485A2900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B046529E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B04992FC50>]}
+
+
+============================== 15:00:11.335031 | 87fd4695-44ed-4539-acf2-8d2b164f4a94 ==============================
+[0m15:00:11.335031 [info ] [MainThread]: Running with dbt=1.10.13
+[0m15:00:11.335414 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt test --select Recipe_stageing', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'log_cache_events': 'False', 'empty': 'None', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m15:00:11.983841 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '87fd4695-44ed-4539-acf2-8d2b164f4a94', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B048CB0640>]}
+[0m15:00:12.041335 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '87fd4695-44ed-4539-acf2-8d2b164f4a94', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B0483EF790>]}
+[0m15:00:12.042599 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m15:00:12.204058 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m15:00:12.287991 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:00:12.288260 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:00:12.318936 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '87fd4695-44ed-4539-acf2-8d2b164f4a94', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B0729F7C50>]}
+[0m15:00:12.370038 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:00:12.371638 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:00:12.393927 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '87fd4695-44ed-4539-acf2-8d2b164f4a94', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B0740B3890>]}
+[0m15:00:12.394267 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 493 macros
+[0m15:00:12.394509 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '87fd4695-44ed-4539-acf2-8d2b164f4a94', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B074140AD0>]}
+[0m15:00:12.394868 [warn ] [MainThread]: The selection criterion 'Recipe_stageing' does not match any enabled nodes
+[0m15:00:12.395638 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m15:00:12.397130 [debug] [MainThread]: Command end result
+[0m15:00:12.408826 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:00:12.410403 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:00:12.412879 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m15:00:12.413436 [debug] [MainThread]: Command `dbt test` succeeded at 15:00:12.413336 after 1.19 seconds
+[0m15:00:12.413738 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B072AB1640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B04976FB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B073FF3C50>]}
+[0m15:00:12.414020 [debug] [MainThread]: Flushing usage events
+[0m15:00:13.514674 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:06:23.551938 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002173D362900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002173B289E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002173E6EFC50>]}
+
+
+============================== 15:06:23.556007 | 299a16c5-e467-40d1-a247-3537f6343461 ==============================
+[0m15:06:23.556007 [info ] [MainThread]: Running with dbt=1.10.13
+[0m15:06:23.556381 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt test --select Recipe_stageing', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'quiet': 'False', 'empty': 'None', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m15:06:24.192886 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '299a16c5-e467-40d1-a247-3537f6343461', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002173DA70640>]}
+[0m15:06:24.249468 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '299a16c5-e467-40d1-a247-3537f6343461', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002173D1AF790>]}
+[0m15:06:24.250473 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m15:06:24.415457 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m15:06:24.523336 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m15:06:24.523810 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://macros\tests\test_recipe_required_fields.sql
+[0m15:06:24.759597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '299a16c5-e467-40d1-a247-3537f6343461', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000217677F5350>]}
+[0m15:06:24.813253 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:06:24.815364 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:06:24.840201 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '299a16c5-e467-40d1-a247-3537f6343461', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021768E4A210>]}
+[0m15:06:24.840529 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 493 macros
+[0m15:06:24.840764 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '299a16c5-e467-40d1-a247-3537f6343461', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000217690E9010>]}
+[0m15:06:24.841115 [warn ] [MainThread]: The selection criterion 'Recipe_stageing' does not match any enabled nodes
+[0m15:06:24.841807 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m15:06:24.842169 [debug] [MainThread]: Command end result
+[0m15:06:24.854477 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:06:24.855946 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:06:24.858150 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m15:06:24.858675 [debug] [MainThread]: Command `dbt test` succeeded at 15:06:24.858594 after 1.40 seconds
+[0m15:06:24.858910 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021768E6FD40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002173E52FB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000217690AC950>]}
+[0m15:06:24.859136 [debug] [MainThread]: Flushing usage events
+[0m15:06:25.927317 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:09:30.315488 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2DDD2900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2BD79E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2F15FC50>]}
+
+
+============================== 15:09:30.319707 | 8d84f05f-b75d-4da8-9f01-aedc671b29b2 ==============================
+[0m15:09:30.319707 [info ] [MainThread]: Running with dbt=1.10.13
+[0m15:09:30.320156 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt test --select Recipe_stageing', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m15:09:30.963061 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8d84f05f-b75d-4da8-9f01-aedc671b29b2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2E4E0640>]}
+[0m15:09:31.021107 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8d84f05f-b75d-4da8-9f01-aedc671b29b2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2DC1F790>]}
+[0m15:09:31.022465 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m15:09:31.187072 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m15:09:31.301037 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:09:31.301320 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:09:31.331341 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8d84f05f-b75d-4da8-9f01-aedc671b29b2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F581C7C50>]}
+[0m15:09:31.384793 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:09:31.386336 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:09:31.409896 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '8d84f05f-b75d-4da8-9f01-aedc671b29b2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F59883890>]}
+[0m15:09:31.410221 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 493 macros
+[0m15:09:31.410452 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8d84f05f-b75d-4da8-9f01-aedc671b29b2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F59910AD0>]}
+[0m15:09:31.410794 [warn ] [MainThread]: The selection criterion 'Recipe_stageing' does not match any enabled nodes
+[0m15:09:31.411482 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m15:09:31.412658 [debug] [MainThread]: Command end result
+[0m15:09:31.424228 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:09:31.425579 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:09:31.427762 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m15:09:31.428264 [debug] [MainThread]: Command `dbt test` succeeded at 15:09:31.428185 after 1.22 seconds
+[0m15:09:31.428491 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F5827D640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2EF97B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F597C3C50>]}
+[0m15:09:31.428702 [debug] [MainThread]: Flushing usage events
+[0m15:09:32.491169 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:21:52.533146 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023116CD2900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023114C39E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002311805FC50>]}
+
+
+============================== 15:21:52.538631 | bf72580a-921a-4d15-9b26-cdc6a771e4d3 ==============================
+[0m15:21:52.538631 [info ] [MainThread]: Running with dbt=1.10.13
+[0m15:21:52.539186 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --select Recipe_stageing', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'None', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'write_json': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m15:21:53.214385 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'bf72580a-921a-4d15-9b26-cdc6a771e4d3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000231173E0640>]}
+[0m15:21:53.272271 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'bf72580a-921a-4d15-9b26-cdc6a771e4d3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023116B1F790>]}
+[0m15:21:53.273368 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m15:21:53.690475 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m15:21:56.024712 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:21:56.025018 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:21:56.055267 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'bf72580a-921a-4d15-9b26-cdc6a771e4d3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023141187C50>]}
+[0m15:21:56.105560 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:21:56.128338 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:21:56.156719 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'bf72580a-921a-4d15-9b26-cdc6a771e4d3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023142843890>]}
+[0m15:21:56.157050 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 493 macros
+[0m15:21:56.157283 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bf72580a-921a-4d15-9b26-cdc6a771e4d3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000231428D0AD0>]}
+[0m15:21:56.157643 [warn ] [MainThread]: The selection criterion 'Recipe_stageing' does not match any enabled nodes
+[0m15:21:56.158361 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m15:21:56.159562 [debug] [MainThread]: Command end result
+[0m15:21:56.171659 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:21:56.173407 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:21:56.175833 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m15:21:56.176351 [debug] [MainThread]: Command `dbt test` succeeded at 15:21:56.176271 after 3.79 seconds
+[0m15:21:56.176582 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023141241640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023117E9FB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023142783C50>]}
+[0m15:21:56.176798 [debug] [MainThread]: Flushing usage events
+[0m15:21:57.346388 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:54:44.729611 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFA46E2900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFA2609E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFA5A6FC50>]}
+
+
+============================== 15:54:44.734807 | 1ecad916-3587-4de7-810f-6edfb18177af ==============================
+[0m15:54:44.734807 [info ] [MainThread]: Running with dbt=1.10.13
+[0m15:54:44.735332 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --project-dir C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project --profiles-dir C:\\Users\\Sanad Hamad\\.dbt --select source:POC_DB2.Recipe_stageing+recipe_required_fields', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'empty': 'None', 'log_cache_events': 'False', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m15:54:45.386551 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '1ecad916-3587-4de7-810f-6edfb18177af', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFA4DF0640>]}
+[0m15:54:45.452589 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '1ecad916-3587-4de7-810f-6edfb18177af', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFA452F790>]}
+[0m15:54:45.454054 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m15:54:45.616163 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m15:54:45.705778 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:54:45.706043 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:54:45.735422 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '1ecad916-3587-4de7-810f-6edfb18177af', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFCEBB7C50>]}
+[0m15:54:45.789619 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:54:45.791287 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:54:45.816036 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '1ecad916-3587-4de7-810f-6edfb18177af', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFD0273890>]}
+[0m15:54:45.816360 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 493 macros
+[0m15:54:45.816595 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '1ecad916-3587-4de7-810f-6edfb18177af', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFD0300BB0>]}
+[0m15:54:45.817072 [warn ] [MainThread]: The selection criterion 'source:POC_DB2.Recipe_stageing+recipe_required_fields' does not match any enabled nodes
+[0m15:54:45.817760 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m15:54:45.818973 [debug] [MainThread]: Command end result
+[0m15:54:45.830165 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:54:45.831607 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:54:45.833837 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m15:54:45.834345 [debug] [MainThread]: Command `dbt test` succeeded at 15:54:45.834258 after 1.22 seconds
+[0m15:54:45.834603 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFCEC6D640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFA58AFB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFD01B3C50>]}
+[0m15:54:45.834827 [debug] [MainThread]: Flushing usage events
+[0m15:54:46.936086 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:59:29.744850 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029EF5652900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029EF3579E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029EF69DFC50>]}
+
+
+============================== 15:59:29.748248 | a3644bce-1c13-4c27-a854-43136bea328b ==============================
+[0m15:59:29.748248 [info ] [MainThread]: Running with dbt=1.10.13
+[0m15:59:29.748634 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --project-dir C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project --profiles-dir C:\\Users\\Sanad Hamad\\.dbt --select source:POC_DB2.Recipe_stageing+recipe_required_fields', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'printer_width': '80', 'empty': 'None', 'quiet': 'False', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m15:59:30.406272 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a3644bce-1c13-4c27-a854-43136bea328b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029EF5D60640>]}
+[0m15:59:30.470407 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a3644bce-1c13-4c27-a854-43136bea328b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029EF549F790>]}
+[0m15:59:30.471570 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m15:59:30.633926 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m15:59:30.722775 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:59:30.723093 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:59:30.753810 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'a3644bce-1c13-4c27-a854-43136bea328b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029E9FD07C50>]}
+[0m15:59:30.810925 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:59:30.812557 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:59:30.838848 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'a3644bce-1c13-4c27-a854-43136bea328b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029EA13C3890>]}
+[0m15:59:30.839193 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 493 macros
+[0m15:59:30.839591 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a3644bce-1c13-4c27-a854-43136bea328b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029EA1450BB0>]}
+[0m15:59:30.840153 [warn ] [MainThread]: The selection criterion 'source:POC_DB2.Recipe_stageing+recipe_required_fields' does not match any enabled nodes
+[0m15:59:30.840984 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m15:59:30.842320 [debug] [MainThread]: Command end result
+[0m15:59:30.857633 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m15:59:30.859004 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m15:59:30.861306 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m15:59:30.861820 [debug] [MainThread]: Command `dbt test` succeeded at 15:59:30.861741 after 1.23 seconds
+[0m15:59:30.862048 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029E9FDC1640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029EF681FB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029EA1303C50>]}
+[0m15:59:30.862262 [debug] [MainThread]: Flushing usage events
+[0m15:59:32.115101 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:02:53.657334 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B086FF2900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B084F19E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B08837FC50>]}
+
+
+============================== 16:02:53.664889 | 464a4b7e-0121-4d49-9100-6b180da9b963 ==============================
+[0m16:02:53.664889 [info ] [MainThread]: Running with dbt=1.10.13
+[0m16:02:53.665562 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --project-dir C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project --profiles-dir C:\\Users\\Sanad Hamad\\.dbt --select source:POC_DB2.Recipe_stageing+recipe_required_fields', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'use_experimental_parser': 'False', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'static_parser': 'True', 'write_json': 'True'}
+[0m16:02:54.313346 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '464a4b7e-0121-4d49-9100-6b180da9b963', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B087700640>]}
+[0m16:02:54.372671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '464a4b7e-0121-4d49-9100-6b180da9b963', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B086E3F790>]}
+[0m16:02:54.373722 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m16:02:54.541808 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m16:02:54.632563 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m16:02:54.632836 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m16:02:54.662800 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '464a4b7e-0121-4d49-9100-6b180da9b963', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0B1467C50>]}
+[0m16:02:54.716282 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m16:02:54.717951 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m16:02:54.740706 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '464a4b7e-0121-4d49-9100-6b180da9b963', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0B2B23890>]}
+[0m16:02:54.741061 [info ] [MainThread]: Found 1 model, 1 test, 1 source, 493 macros
+[0m16:02:54.741318 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '464a4b7e-0121-4d49-9100-6b180da9b963', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0B2BB0BB0>]}
+[0m16:02:54.741837 [warn ] [MainThread]: The selection criterion 'source:POC_DB2.Recipe_stageing+recipe_required_fields' does not match any enabled nodes
+[0m16:02:54.742608 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m16:02:54.743845 [debug] [MainThread]: Command end result
+[0m16:02:54.754875 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m16:02:54.756107 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m16:02:54.758255 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m16:02:54.758783 [debug] [MainThread]: Command `dbt test` succeeded at 16:02:54.758700 after 1.23 seconds
+[0m16:02:54.759018 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0B1521640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0881BFB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0B2A63C50>]}
+[0m16:02:54.759246 [debug] [MainThread]: Flushing usage events
+[0m16:02:55.905829 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:28:04.577586 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001758F412900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001758D339E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001759079BC50>]}
+
+
+============================== 16:28:04.583096 | 4a6536f6-96d6-4b52-9f1f-92bb27c67939 ==============================
+[0m16:28:04.583096 [info ] [MainThread]: Running with dbt=1.10.13
+[0m16:28:04.583650 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --project-dir C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project --profiles-dir C:\\Users\\Sanad Hamad\\.dbt --select Recipe_stageing+recipe_required_fields', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'printer_width': '80', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m16:28:05.228148 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4a6536f6-96d6-4b52-9f1f-92bb27c67939', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001758FB20640>]}
+[0m16:28:05.284085 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '4a6536f6-96d6-4b52-9f1f-92bb27c67939', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001758F25F790>]}
+[0m16:28:05.285159 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m16:28:05.442967 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m16:28:05.557813 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 3 files changed.
+[0m16:28:05.558190 [debug] [MainThread]: Partial parsing: added file: poc_dagster://models\Recipe_stageing.sql
+[0m16:28:05.558467 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://models\schema.yml
+[0m16:28:05.558703 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://models\sources.yml
+[0m16:28:05.558929 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://macros\tests\test_recipe_required_fields.sql
+[0m16:28:05.887854 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '4a6536f6-96d6-4b52-9f1f-92bb27c67939', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000175BAE78850>]}
+[0m16:28:05.931766 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m16:28:05.933276 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m16:28:05.957894 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '4a6536f6-96d6-4b52-9f1f-92bb27c67939', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000175BB25C5F0>]}
+[0m16:28:05.958221 [info ] [MainThread]: Found 2 models, 1 test, 493 macros
+[0m16:28:05.958449 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '4a6536f6-96d6-4b52-9f1f-92bb27c67939', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000175BB1720B0>]}
+[0m16:28:05.958794 [warn ] [MainThread]: The selection criterion 'Recipe_stageing+recipe_required_fields' does not match any enabled nodes
+[0m16:28:05.959504 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m16:28:05.959864 [debug] [MainThread]: Command end result
+[0m16:28:05.971253 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m16:28:05.972692 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m16:28:05.974810 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m16:28:05.975331 [debug] [MainThread]: Command `dbt test` succeeded at 16:28:05.975252 after 1.53 seconds
+[0m16:28:05.975563 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000175BB227EE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000175905DBB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000175BB14FF50>]}
+[0m16:28:05.975785 [debug] [MainThread]: Flushing usage events
+[0m16:28:06.994294 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:37:58.455442 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029556412900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029554339E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002955779FC50>]}
+
+
+============================== 16:37:58.459178 | c3302bb2-8296-46be-aec7-728f3d463c2d ==============================
+[0m16:37:58.459178 [info ] [MainThread]: Running with dbt=1.10.13
+[0m16:37:58.459564 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt test --project-dir C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project --profiles-dir C:\\Users\\Sanad Hamad\\.dbt --select Recipe_stageing+recipe_required_fields', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'printer_width': '80', 'use_experimental_parser': 'False', 'empty': 'None', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m16:37:59.108696 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c3302bb2-8296-46be-aec7-728f3d463c2d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029556B20640>]}
+[0m16:37:59.166339 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c3302bb2-8296-46be-aec7-728f3d463c2d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002955625F790>]}
+[0m16:37:59.167774 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m16:37:59.332941 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m16:37:59.438129 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m16:37:59.438407 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m16:37:59.464806 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c3302bb2-8296-46be-aec7-728f3d463c2d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295009C5650>]}
+[0m16:37:59.507463 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m16:37:59.508930 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m16:37:59.533351 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c3302bb2-8296-46be-aec7-728f3d463c2d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002950207F6B0>]}
+[0m16:37:59.533729 [info ] [MainThread]: Found 2 models, 1 test, 493 macros
+[0m16:37:59.533986 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c3302bb2-8296-46be-aec7-728f3d463c2d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295021083D0>]}
+[0m16:37:59.534336 [warn ] [MainThread]: The selection criterion 'Recipe_stageing+recipe_required_fields' does not match any enabled nodes
+[0m16:37:59.535048 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m16:37:59.536276 [debug] [MainThread]: Command end result
+[0m16:37:59.547519 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m16:37:59.548889 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m16:37:59.551308 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m16:37:59.551890 [debug] [MainThread]: Command `dbt test` succeeded at 16:37:59.551800 after 1.21 seconds
+[0m16:37:59.552135 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295020B3D40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295575DFB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029501FD3110>]}
+[0m16:37:59.552355 [debug] [MainThread]: Flushing usage events
+[0m16:38:00.778723 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:31:12.906366 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC104AA660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC0E449BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC1181FC50>]}
+
+
+============================== 20:31:12.918489 | 224c0903-000d-4204-9bcc-737c9b30cbee ==============================
+[0m20:31:12.918489 [info ] [MainThread]: Running with dbt=1.10.13
+[0m20:31:12.919423 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt run --project-dir C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project --select recipe_ingredient_status', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt'}
+[0m20:31:16.212147 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '224c0903-000d-4204-9bcc-737c9b30cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC10BA0640>]}
+[0m20:31:16.270214 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '224c0903-000d-4204-9bcc-737c9b30cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC102DF790>]}
+[0m20:31:16.271771 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m20:31:16.787341 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m20:31:18.685846 [debug] [MainThread]: Partial parsing enabled: 4 files deleted, 1 files added, 0 files changed.
+[0m20:31:18.686261 [debug] [MainThread]: Partial parsing: added file: poc_dagster://models\recipe_ingredient_status.sql
+[0m20:31:18.686521 [debug] [MainThread]: Partial parsing: deleted file: poc_dagster://models\Recipe_stageing.sql
+[0m20:31:18.686693 [debug] [MainThread]: Partial parsing: deleted file: poc_dagster://macros\tests\test_recipe_required_fields.sql
+[0m20:31:18.884036 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '224c0903-000d-4204-9bcc-737c9b30cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC3BED8850>]}
+[0m20:31:18.916106 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m20:31:18.945746 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m20:31:18.983769 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '224c0903-000d-4204-9bcc-737c9b30cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC3A8DFD40>]}
+[0m20:31:18.984079 [info ] [MainThread]: Found 2 models, 492 macros
+[0m20:31:18.984420 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '224c0903-000d-4204-9bcc-737c9b30cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC3C0E0830>]}
+[0m20:31:18.985334 [info ] [MainThread]: 
+[0m20:31:18.985738 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m20:31:18.985994 [info ] [MainThread]: 
+[0m20:31:18.986299 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m20:31:18.986981 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2'
+[0m20:31:22.147106 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2"
+[0m20:31:22.147534 [debug] [ThreadPool]: On list_POC_DB2: show terse schemas in database POC_DB2
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2"} */
+[0m20:31:22.147818 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:31:25.902733 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 3.755 seconds
+[0m20:31:25.910163 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2_POC_SCHEMA2'
+[0m20:31:25.920021 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2_POC_SCHEMA2"
+[0m20:31:25.920324 [debug] [ThreadPool]: On list_POC_DB2_POC_SCHEMA2: show objects in POC_DB2.POC_SCHEMA2
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2_POC_SCHEMA2"} */;
+[0m20:31:25.920516 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:31:26.659609 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.739 seconds
+[0m20:31:26.664990 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '224c0903-000d-4204-9bcc-737c9b30cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC3C8DF790>]}
+[0m20:31:26.673987 [debug] [Thread-1 (]: Began running node model.poc_dagster.recipe_ingredient_status
+[0m20:31:26.674977 [info ] [Thread-1 (]: 1 of 1 START sql table model POC_SCHEMA2.recipe_ingredient_status .............. [RUN]
+[0m20:31:26.676214 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.poc_dagster.recipe_ingredient_status'
+[0m20:31:26.676879 [debug] [Thread-1 (]: Began compiling node model.poc_dagster.recipe_ingredient_status
+[0m20:31:26.684930 [debug] [Thread-1 (]: Writing injected SQL for node "model.poc_dagster.recipe_ingredient_status"
+[0m20:31:26.685933 [debug] [Thread-1 (]: Began executing node model.poc_dagster.recipe_ingredient_status
+[0m20:31:26.706617 [debug] [Thread-1 (]: Writing runtime sql for node "model.poc_dagster.recipe_ingredient_status"
+[0m20:31:26.708177 [debug] [Thread-1 (]: Using snowflake connection "model.poc_dagster.recipe_ingredient_status"
+[0m20:31:26.708480 [debug] [Thread-1 (]: On model.poc_dagster.recipe_ingredient_status: create or replace transient table POC_DB2.POC_SCHEMA2.recipe_ingredient_status
+    
+    
+    
+    as (-- models/recipe_ingredient_status.sql
+SELECT 
+    r.Recipe,
+    r.Ingredient,
+    r.Quantity,
+    r.Unit AS Recipe_Unit,
+    CASE 
+        WHEN r.Ingredient IN (SELECT Ingredient FROM POC_DB2.POC_SCHEMA2.Ingredient) 
+        THEN '✅ Exists in Ingredient Master'
+        ELSE '❌ Missing in Ingredient Master'
+    END AS Ingredient_Status
+FROM POC_DB2.POC_SCHEMA2.Recipe_stageing r
+ORDER BY r.Recipe, r.Ingredient
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "node_id": "model.poc_dagster.recipe_ingredient_status"} */;
+[0m20:31:26.708713 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m20:31:27.472409 [debug] [Thread-1 (]: Snowflake adapter: Snowflake query id: 01bfcbfb-0000-a084-0000-d47900025046
+[0m20:31:27.472749 [debug] [Thread-1 (]: Snowflake adapter: Snowflake error: 001003 (42000): SQL compilation error:
+syntax error line 18 at position 152 unexpected ';'.
+[0m20:31:27.486065 [debug] [Thread-1 (]: Database Error in model recipe_ingredient_status (models\recipe_ingredient_status.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 18 at position 152 unexpected ';'.
+  compiled code at target\run\poc_dagster\models\recipe_ingredient_status.sql
+[0m20:31:27.487830 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '224c0903-000d-4204-9bcc-737c9b30cbee', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC3CDD3A10>]}
+[0m20:31:27.488346 [error] [Thread-1 (]: 1 of 1 ERROR creating sql table model POC_SCHEMA2.recipe_ingredient_status ..... [[31mERROR[0m in 0.81s]
+[0m20:31:27.488959 [debug] [Thread-1 (]: Finished running node model.poc_dagster.recipe_ingredient_status
+[0m20:31:27.489361 [debug] [Thread-4 (]: Marking all children of 'model.poc_dagster.recipe_ingredient_status' to be skipped because of status 'error'.  Reason: Database Error in model recipe_ingredient_status (models\recipe_ingredient_status.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 18 at position 152 unexpected ';'.
+  compiled code at target\run\poc_dagster\models\recipe_ingredient_status.sql.
+[0m20:31:27.490588 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:31:27.490839 [debug] [MainThread]: Connection 'list_POC_DB2' was left open.
+[0m20:31:27.491042 [debug] [MainThread]: On list_POC_DB2: Close
+[0m20:31:27.738386 [debug] [MainThread]: Connection 'list_POC_DB2_POC_SCHEMA2' was left open.
+[0m20:31:27.739278 [debug] [MainThread]: On list_POC_DB2_POC_SCHEMA2: Close
+[0m20:31:27.966818 [debug] [MainThread]: Connection 'model.poc_dagster.recipe_ingredient_status' was left open.
+[0m20:31:27.967650 [debug] [MainThread]: On model.poc_dagster.recipe_ingredient_status: Close
+[0m20:31:28.201087 [info ] [MainThread]: 
+[0m20:31:28.202416 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 9.21 seconds (9.21s).
+[0m20:31:28.204224 [debug] [MainThread]: Command end result
+[0m20:31:28.225237 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m20:31:28.226825 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m20:31:28.231047 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m20:31:28.231259 [info ] [MainThread]: 
+[0m20:31:28.231635 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m20:31:28.231942 [info ] [MainThread]: 
+[0m20:31:28.232313 [error] [MainThread]: [31mFailure in model recipe_ingredient_status (models\recipe_ingredient_status.sql)[0m
+[0m20:31:28.232589 [error] [MainThread]:   Database Error in model recipe_ingredient_status (models\recipe_ingredient_status.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 18 at position 152 unexpected ';'.
+  compiled code at target\run\poc_dagster\models\recipe_ingredient_status.sql
+[0m20:31:28.232795 [info ] [MainThread]: 
+[0m20:31:28.233018 [info ] [MainThread]:   compiled code at target\compiled\poc_dagster\models\recipe_ingredient_status.sql
+[0m20:31:28.233200 [info ] [MainThread]: 
+[0m20:31:28.233419 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m20:31:28.233953 [debug] [MainThread]: Command `dbt run` failed at 20:31:28.233867 after 15.51 seconds
+[0m20:31:28.234195 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC3CF1CD60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC3CE9E350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FC3CE9E3F0>]}
+[0m20:31:28.234428 [debug] [MainThread]: Flushing usage events
+[0m20:31:29.213924 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:31:54.308530 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B53A96660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B51A39BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B54E0FC50>]}
+
+
+============================== 20:31:54.312712 | 7ded24ea-8860-4fb7-9ebe-381695c1be07 ==============================
+[0m20:31:54.312712 [info ] [MainThread]: Running with dbt=1.10.13
+[0m20:31:54.313279 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt run --project-dir C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project --select recipe_ingredient_status', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'False', 'quiet': 'False', 'use_experimental_parser': 'False', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Sanad Hamad\\Documents\\poc_dagster\\dbt_project\\logs', 'profiles_dir': 'C:\\Users\\Sanad Hamad\\.dbt', 'static_parser': 'True', 'write_json': 'True'}
+[0m20:31:54.980279 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7ded24ea-8860-4fb7-9ebe-381695c1be07', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B54190640>]}
+[0m20:31:55.040957 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7ded24ea-8860-4fb7-9ebe-381695c1be07', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B538CF790>]}
+[0m20:31:55.042053 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m20:31:55.278372 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m20:31:55.381313 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m20:31:55.381700 [debug] [MainThread]: Partial parsing: updated file: poc_dagster://models\recipe_ingredient_status.sql
+[0m20:31:55.585565 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '7ded24ea-8860-4fb7-9ebe-381695c1be07', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B7DEC6550>]}
+[0m20:31:55.620223 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m20:31:55.621870 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m20:31:55.639922 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '7ded24ea-8860-4fb7-9ebe-381695c1be07', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B7DEBFD40>]}
+[0m20:31:55.640274 [info ] [MainThread]: Found 2 models, 492 macros
+[0m20:31:55.640699 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7ded24ea-8860-4fb7-9ebe-381695c1be07', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B7F6C4670>]}
+[0m20:31:55.641736 [info ] [MainThread]: 
+[0m20:31:55.642126 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m20:31:55.642356 [info ] [MainThread]: 
+[0m20:31:55.642671 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m20:31:55.643382 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2'
+[0m20:31:55.685594 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2"
+[0m20:31:55.685902 [debug] [ThreadPool]: On list_POC_DB2: show terse schemas in database POC_DB2
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2"} */
+[0m20:31:55.686091 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:31:56.925887 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 1.240 seconds
+[0m20:31:56.935513 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_POC_DB2_POC_SCHEMA2'
+[0m20:31:56.949044 [debug] [ThreadPool]: Using snowflake connection "list_POC_DB2_POC_SCHEMA2"
+[0m20:31:56.949342 [debug] [ThreadPool]: On list_POC_DB2_POC_SCHEMA2: show objects in POC_DB2.POC_SCHEMA2
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "connection_name": "list_POC_DB2_POC_SCHEMA2"} */;
+[0m20:31:56.949526 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:31:57.532264 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.582 seconds
+[0m20:31:57.538924 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7ded24ea-8860-4fb7-9ebe-381695c1be07', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B00027450>]}
+[0m20:31:57.543514 [debug] [Thread-1 (]: Began running node model.poc_dagster.recipe_ingredient_status
+[0m20:31:57.544152 [info ] [Thread-1 (]: 1 of 1 START sql table model POC_SCHEMA2.recipe_ingredient_status .............. [RUN]
+[0m20:31:57.544905 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.poc_dagster.recipe_ingredient_status'
+[0m20:31:57.545303 [debug] [Thread-1 (]: Began compiling node model.poc_dagster.recipe_ingredient_status
+[0m20:31:57.551181 [debug] [Thread-1 (]: Writing injected SQL for node "model.poc_dagster.recipe_ingredient_status"
+[0m20:31:57.552004 [debug] [Thread-1 (]: Began executing node model.poc_dagster.recipe_ingredient_status
+[0m20:31:57.572159 [debug] [Thread-1 (]: Writing runtime sql for node "model.poc_dagster.recipe_ingredient_status"
+[0m20:31:57.573288 [debug] [Thread-1 (]: Using snowflake connection "model.poc_dagster.recipe_ingredient_status"
+[0m20:31:57.573576 [debug] [Thread-1 (]: On model.poc_dagster.recipe_ingredient_status: create or replace transient table POC_DB2.POC_SCHEMA2.recipe_ingredient_status
+    
+    
+    
+    as (-- models/recipe_ingredient_status.sql
+SELECT 
+    r.Recipe,
+    r.Ingredient,
+    r.Quantity,
+    r.Unit AS Recipe_Unit,
+    CASE 
+        WHEN r.Ingredient IN (SELECT Ingredient FROM POC_DB2.POC_SCHEMA2.Ingredient) 
+        THEN '✅ Exists in Ingredient Master'
+        ELSE '❌ Missing in Ingredient Master'
+    END AS Ingredient_Status
+FROM POC_DB2.POC_SCHEMA2.Recipe_stageing r
+ORDER BY r.Recipe, r.Ingredient
+    )
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "poc_dbt", "target_name": "dev", "node_id": "model.poc_dagster.recipe_ingredient_status"} */;
+[0m20:31:57.573840 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m20:32:05.635219 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 8.061 seconds
+[0m20:32:05.654055 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7ded24ea-8860-4fb7-9ebe-381695c1be07', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B00511850>]}
+[0m20:32:05.654533 [info ] [Thread-1 (]: 1 of 1 OK created sql table model POC_SCHEMA2.recipe_ingredient_status ......... [[32mSUCCESS 1[0m in 8.11s]
+[0m20:32:05.655186 [debug] [Thread-1 (]: Finished running node model.poc_dagster.recipe_ingredient_status
+[0m20:32:05.656169 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:32:05.656378 [debug] [MainThread]: Connection 'list_POC_DB2' was left open.
+[0m20:32:05.656562 [debug] [MainThread]: On list_POC_DB2: Close
+[0m20:32:05.913562 [debug] [MainThread]: Connection 'list_POC_DB2_POC_SCHEMA2' was left open.
+[0m20:32:05.914391 [debug] [MainThread]: On list_POC_DB2_POC_SCHEMA2: Close
+[0m20:32:06.135765 [debug] [MainThread]: Connection 'model.poc_dagster.recipe_ingredient_status' was left open.
+[0m20:32:06.136618 [debug] [MainThread]: On model.poc_dagster.recipe_ingredient_status: Close
+[0m20:32:06.467147 [info ] [MainThread]: 
+[0m20:32:06.467634 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 10.82 seconds (10.82s).
+[0m20:32:06.468244 [debug] [MainThread]: Command end result
+[0m20:32:06.494435 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\manifest.json
+[0m20:32:06.495953 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\semantic_manifest.json
+[0m20:32:06.500982 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Sanad Hamad\Documents\poc_dagster\dbt_project\target\run_results.json
+[0m20:32:06.501235 [info ] [MainThread]: 
+[0m20:32:06.501578 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m20:32:06.501794 [info ] [MainThread]: 
+[0m20:32:06.501997 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m20:32:06.502516 [debug] [MainThread]: Command `dbt run` succeeded at 20:32:06.502430 after 12.29 seconds
+[0m20:32:06.502757 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B7F68F6A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B005245F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B00525450>]}
+[0m20:32:06.502984 [debug] [MainThread]: Flushing usage events
+[0m20:32:07.606022 [debug] [MainThread]: An error was encountered while trying to flush usage events

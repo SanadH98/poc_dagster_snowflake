@@ -1,0 +1,40 @@
+# ------------------------------------------------------------------------
+# DBT Project Configuration File
+# File: dbt_project.yml
+# Purpose:
+#   - Defines the DBT project metadata and folder structure.
+#   - Configures how models are materialized (tables/views) in Snowflake.
+#   - Links DBT project to a specific profile for connection information.
+# ------------------------------------------------------------------------
+
+name: 'poc_dagster'          # Name of the DBT project. Used internally by DBT.
+version: '1.0'                # Version of the project. Useful for tracking changes.
+config-version: 2             # Required for DBT v1+ projects. Determines config schema.
+
+# The profile to use when connecting to the database. Must match a profile defined in profiles.yml
+profile: 'poc_dbt'            
+
+# Paths and folder locations
+model-paths: ["models"]       # Where DBT looks for SQL models (queries).
+target-path: "target"         # Folder where compiled SQL and artifacts are stored.
+clean-targets:
+  - "target"                  # Allows DBT to clean compiled files during `dbt clean`.
+  - "dbt_modules"             # Optional: remove installed DBT packages during cleanup.
+
+# ------------------------------------------------------------------------
+# Model configuration
+# ------------------------------------------------------------------------
+models:
+  poc_dagster:
+    +materialized: table      # Materialization method for models in this project.
+                               # Options:
+                               #   table -> creates a physical table in Snowflake
+                               #   view  -> creates a virtual view
+                               #   incremental -> adds new data to an existing table
+                               #   ephemeral -> temporary model for in-memory transformations
+
+# Notes:
+# - This file is required for DBT to know where to find your models, how to connect,
+#   and how to materialize the output.
+# - Combined with profiles.yml, it allows DBT to execute SQL against Snowflake.
+# - Changing `+materialized` affects whether a table is physically created or just a view.
