@@ -14,7 +14,7 @@ WHERE
     OR Ingredient IS NULL OR TRIM(Ingredient) = ''
     
     -- Check if Quantity field is NULL
-    OR Quantity IS NULL
+    OR Quantity IS NULL  OR TRIM(Quantity) = '0'
     
     -- Check if Unit field is NULL, empty, or zero (invalid value)
-    OR Unit IS NULL OR TRIM(Unit) = '' OR TRIM(Unit) = '0';
+    OR Unit IS NULL OR TRIM(Unit) = '' OR TRIM(Unit) = '0'

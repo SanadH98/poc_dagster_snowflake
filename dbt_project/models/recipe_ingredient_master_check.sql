@@ -22,7 +22,7 @@
 -- ------------------------------------------------------------------------
 
 SELECT 
-    r.RecipeId,                       -- Unique identifier for each recipe
+    r.ID,                       -- Unique identifier for each recipe
     r.Recipe,                         -- Recipe name
     r.Ingredient,                      -- Ingredient name
     r.Quantity,                        -- Quantity used in the recipe
@@ -33,4 +33,4 @@ SELECT
         ELSE '❌ Missing in Ingredient Master' -- Ingredient is missing in master table
     END AS Ingredient_Status
 FROM POC_DB2.POC_SCHEMA2.Recipe_stageing r
-ORDER BY r.Recipe, r.Ingredient;        -- Sort for readability
+ORDER BY r.Recipe, r.Ingredient        -- Sort for readability

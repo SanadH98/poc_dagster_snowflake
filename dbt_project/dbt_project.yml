@@ -26,7 +26,7 @@ clean-targets:
 # ------------------------------------------------------------------------
 models:
   poc_dagster:
-    +materialized: table      # Materialization method for models in this project.
+    +materialized: view      # Materialization method for models in this project.
                                # Options:
                                #   table -> creates a physical table in Snowflake
                                #   view  -> creates a virtual view

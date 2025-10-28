@@ -9,7 +9,7 @@ from pathlib import Path
 #   - This folder contains all DBT models and dbt_project.yml.
 #   - Centralizing the path ensures all Dagster jobs use the same DBT project.
 # ------------------------------------------------------------------------
-DBT_PROJECT_DIR = Path(__file__).parent.parent.parent / "dbt_project"
+DBT_PROJECT_DIR = Path(r"C:\Users\Sanad Hamad\Documents\sanadpoc\poc_dagster_snowflake\dbt_project")
 
 # ------------------------------------------------------------------------
 # Configure DBT CLI Resource

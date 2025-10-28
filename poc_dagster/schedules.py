@@ -20,12 +20,12 @@ from poc_dagster.jobs.job_recipe_required_fields import recipe_required_fields_j
 # - Allows monitoring, triggering manually, or pausing if needed.
 
 @schedule(
-    cron_schedule="40 19 * * *",  # Run daily at 7:40 PM UTC
+    cron_schedule="43 9 * * *",  # Run daily at 9:43 AM UTC
     job=recipe_required_fields_job,
     execution_timezone="Asia/Jerusalem"  # Local timezone
 )
 def daily_recipe_required_fields_schedule(_context):
     """
-    Schedule to run the recipe_required_fields_job daily at 7:40 PM UTC (Jerusalem time).
+    Schedule to run the recipe_required_fields_job daily at 9:43 AM UTC (Jerusalem time).
     """
     return {}  # Optional: pass run config here

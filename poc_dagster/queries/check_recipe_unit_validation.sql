@@ -4,6 +4,7 @@
 
 SELECT *
 FROM POC_DB2.POC_SCHEMA2.Recipe_stageing
-WHERE Unit NOT IN ('OZ', 'Each')
+WHERE Unit NOT IN ('OZ', 'Each','oz-wt','Oz-fl','OZ-wt')
    OR Unit IS NULL
-   OR TRIM(Unit) = '';
+   OR TRIM(Unit) = ''
+   OR TRIM(Unit) = '0'

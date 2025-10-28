@@ -8,7 +8,7 @@ def validate_recipe_unit_op(context):
     PURPOSE:
     -------------------------------
     Validate the 'Unit' column in the Recipe_stageing table.  
-    Business rule: Only 'OZ' or 'Each' are allowed values.  
+    Business rule: Only 'OZ' or 'Each' ,'oz-fl', 'OZ-wt' are allowed values.  
 
     -------------------------------
     STEPS:
@@ -16,7 +16,7 @@ def validate_recipe_unit_op(context):
     1️⃣ Read the SQL query from the file 'check_recipe_unit_validation.sql'.
     2️⃣ Connect to Snowflake using the configured Snowflake resource.
     3️⃣ Execute the query to fetch rows that violate the UOM rule.
-    4️⃣ Log all violating rows in the Dagster UI.
+    4️⃣ Log all violating rows in the Dagster UI as key:value pairs.
     5️⃣ Fail the Dagster step if any invalid row is found.
     6️⃣ Log a success message if all rows are valid.
     """
@@ -41,15 +41,19 @@ def validate_recipe_unit_op(context):
         with conn.cursor() as cursor:
             cursor.execute(query)  # Execute validation query
             results = cursor.fetchall()  # Fetch all rows violating the rule
+            columns = [desc[0] for desc in cursor.description]  # Get column names
 
     # -------------------------------
     # Step 4: Process results
     # -------------------------------
     if results:
-        # Log all invalid rows in Dagster UI
+        # Log all invalid rows in key:value format
         context.log.error(f"⚠️ Found rows with invalid Unit values ({len(results)} rows):")
         for row in results:
-            context.log.error(row)
+            row_dict = dict(zip(columns, row))
+            row_str = ", ".join(f"{k}: {v}" for k, v in row_dict.items())
+            context.log.error(row_str)
+
         # Step 5: Fail the step to mark the job as failed
         raise ValueError("UOM validation failed! See logs for details.")
     else:

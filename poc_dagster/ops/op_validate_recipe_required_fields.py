@@ -15,7 +15,7 @@ def validate_recipe_required_fields_op(context):
     -------------------------------
     1. Reads the SQL query from a file in the 'queries' folder.
     2. Executes the query directly on Snowflake using the Snowflake resource.
-    3. Logs all failing rows in the Dagster UI for easy inspection.
+    3. Logs all failing rows as key:value pairs in the Dagster UI for easy inspection.
     4. Raises a ValueError if any invalid rows are found (fails the Dagster step).
     5. If all rows pass, logs a success message and returns True.
     """
@@ -36,26 +36,28 @@ def validate_recipe_required_fields_op(context):
     # -------------------------------
     # Step 2: Execute SQL query in Snowflake
     # -------------------------------
-    # Use the snowflake resource provided in Dagster to get a connection
     with context.resources.snowflake.get_connection() as conn:
-        # Create a cursor to execute SQL
         with conn.cursor() as cursor:
             cursor.execute(query)
             results = cursor.fetchall()  # Fetch all rows that violate the validation
+            columns = [desc[0] for desc in cursor.description]  # Get column names dynamically
 
     # -------------------------------
     # Step 3: Handle query results
     # -------------------------------
     if results:
-        # Log all invalid rows in the Dagster UI
+        # Log all invalid rows in key:value format
         context.log.error(f"⚠️ Found rows with missing required fields ({len(results)} rows):")
         for row in results:
-            context.log.error(row)
+            row_dict = dict(zip(columns, row))
+            row_str = ", ".join(f"{k}: {v}" for k, v in row_dict.items())
+            context.log.error(row_str)
+
         # Raise an exception to mark the Dagster step as failed
         raise ValueError("Required fields validation failed! See logs for details.")
     else:
         # Log success if no rows failed the validation
         context.log.info("✅ All required fields are filled.")
 
-    # Return True for downstream ops or just to indicate success
+    # Return True for downstream ops or to indicate success
     return True

@@ -1,1 +1,0 @@
-{"_invocation_id": "5e5358df-e22d-439a-a667-05ada1a6372f", "linked": {"0": {"name": "source.poc_dagster.POC_DB2.Recipe_stageing", "type": "source", "succ": [2]}, "1": {"name": "model.poc_dagster.total_amount_with_tax", "type": "model"}, "2": {"name": "test.poc_dagster.source_recipe_required_fields_POC_DB2_Recipe_stageing_.7f960ae8ca", "type": "test"}}}

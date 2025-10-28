@@ -1,0 +1,17 @@
+# Dagster / dbt / runtime folders
+dbt_project/logs/
+dbt_project/target/
+logs/
+.tmp_dagster_home_*/
+run/
+
+# Python cache
+__pycache__/
+poc_dagster/__pycache__/
+poc_dagster/jobs/__pycache__/
+poc_dagster/ops/__pycache__/
+poc_dagster/resources/__pycache__/
+
+# Environment
+.env
+.venv
